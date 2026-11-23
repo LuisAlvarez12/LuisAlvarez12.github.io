@@ -13,6 +13,6 @@ const APPS = [
     "mica",
     "peely",
     "timedots",
-    "trashcam",
-    "lathe"
+    "lathe",
+    "nova"
 ];

@@ -1,0 +1,110 @@
+{
+  "name": "Nova",
+  "subtitle": "VR and 3D video player for Apple Vision Pro",
+  "description": "Watch your own flat, 3D, 180°, 360°, fisheye and spatial videos. Adjust the screen and each eye, and import supported files from Files or Photos. Nova can generate and translate subtitles on your device after you download the models.",
+  "icon": "icon.png",
+  "coverImage": "screenshots/AVP-01-watch-any-3d-or-vr-video.jpg",
+  "appStoreUrl": "https://apps.apple.com/app/id6833111105",
+  "accentColor": "#2563eb",
+  "supportUrl": "support.html?id=nova",
+  "platforms": [
+    "visionOS"
+  ],
+  "tags": [
+    "Video",
+    "Immersive",
+    "Subtitles"
+  ],
+  "screenshots": [
+    "screenshots/AVP-01-watch-any-3d-or-vr-video.jpg",
+    "screenshots/AVP-02-ai-subtitles-on-device.jpg",
+    "screenshots/AVP-03-sharpen-video-with-ai.jpg",
+    "screenshots/AVP-04-tune-each-eye.jpg",
+    "screenshots/AVP-05-step-inside-360.jpg",
+    "screenshots/AVP-06-auto-detect-format.jpg",
+    "screenshots/AVP-07-smooth-fast-motion.jpg",
+    "screenshots/AVP-08-sound-that-surrounds-you.jpg",
+    "screenshots/AVP-09-plays-mkv-webm-and-avi.jpg",
+    "screenshots/AVP-10-keep-it-private.jpg"
+  ],
+  "features": [
+    {
+      "icon": "🎬",
+      "title": "Play your own files",
+      "description": "Import from Files or Photos. Nova supports compatible MP4, MOV, MKV, WebM and AVI files. Support depends on the codec, headset and visionOS version."
+    },
+    {
+      "icon": "👓",
+      "title": "Adjust the view",
+      "description": "Place, size or curve the screen and adjust each eye independently."
+    },
+    {
+      "icon": "💬",
+      "title": "On-device subtitles",
+      "description": "Generate and translate subtitles after downloading the required models. Subtitle processing runs on Apple Vision Pro."
+    },
+    {
+      "icon": "🔑",
+      "title": "Nova Pro",
+      "description": "Free access covers the first 3 minutes of playback and AI subtitle processing per video, with up to 5 library entries. Monthly and Lifetime unlock the full length and an unlimited library."
+    }
+  ],
+  "privacyPolicy": {
+    "sections": [
+      {
+        "title": "About this policy",
+        "content": "Rezonating Apps, LLC provides Nova, a video player for Apple Vision Pro. This policy describes how Nova handles your media, app data and purchase information."
+      },
+      {
+        "title": "Videos, photos and subtitles",
+        "content": "Nova accesses videos and subtitle files you select and can reference them in place or copy them into its local library. Nova stores library details, playback settings, bookmarks, thumbnails and generated subtitles on your device. Nova processes your video and audio on your device when generating or translating subtitles. It does not send that content to Rezonating Apps, RevenueCat or the model download provider for subtitle processing. If you choose iCloud Drive or another file provider, or save or share a file through a system service, that service handles the file under its own terms."
+      },
+      {
+        "title": "Subtitle model downloads",
+        "content": "If you download an optional subtitle model, Nova requests the model files from Hugging Face over the internet. The download provider receives the network information needed to serve the request, such as your IP address and the requested file. These requests do not include your video, audio or subtitles. After setup, subtitle generation and translation use the installed models on the device."
+      },
+      {
+        "title": "Optic ID and Photos",
+        "content": "Nova uses Apple’s system authentication to unlock the app or show its private collection. Nova receives the result of the authentication and does not receive your biometric data or device passcode. Nova asks for permission to add a capture to Photos when you choose to save one. The private collection hides content inside Nova. It does not change access to originals in Files, Photos or another app."
+      },
+      {
+        "title": "Purchases and service providers",
+        "content": "Apple processes purchases and payment details. Nova uses RevenueCat to check purchases, restore access and keep membership up to date. RevenueCat receives purchase history, transaction information and an app-generated identifier for this purpose. Nova does not receive your payment card number or Apple Account password. Rezonating Apps does not use this purchase information for targeted advertising or cross-app tracking. We use service providers to perform these functions under their obligations to protect the information they receive."
+      },
+      {
+        "title": "Retention, deletion and your choices",
+        "content": "Local media copies, generated subtitles and settings remain until you remove them or delete the app. Device backups and files you exported or left with another provider are managed separately. Purchase records are kept as needed to administer purchases and comply with applicable obligations. You can stop future subscription charges in your Apple Account settings, manage Nova’s permissions in visionOS, remove local content, or contact us to ask about access or deletion of information we control. Apple purchase history is managed through Apple."
+      },
+      {
+        "title": "Contact",
+        "content": "For questions or privacy requests, email team@rezonating.app."
+      }
+    ],
+    "lastUpdated": "November 23, 2026"
+  },
+  "termsAndConditions": {
+    "sections": [
+      {
+        "title": "Using Nova",
+        "content": "Nova is provided by Rezonating Apps, LLC for Apple Vision Pro. Apple’s App Store terms and the applicable app license also govern your use of Nova. Nova plays files you provide. You are responsible for having permission to play, copy or share the files you use."
+      },
+      {
+        "title": "Free access and Nova Pro",
+        "content": "Free access includes the first 3 minutes of playback and AI subtitle processing per video and a library of up to 5 videos. Nova Pro removes those limits. The Monthly plan is an auto-renewing subscription. Lifetime is a one-time purchase for Nova Pro in this app. The paywall shows the local price and billing period before confirmation."
+      },
+      {
+        "title": "Billing and cancellation",
+        "content": "Apple charges your Apple Account when you confirm a purchase. Monthly renews automatically unless you cancel at least 24 hours before the current period ends. Manage or cancel in your Apple Account subscription settings. Use Restore Purchases in Nova with the Apple Account used for the purchase. Apple handles refund requests and any applicable refund rules."
+      },
+      {
+        "title": "Playback and subtitles",
+        "content": "Playback support varies by file, codec, headset and visionOS version. Generated or translated subtitles can contain errors. Review important subtitles before relying on them. Subtitle generation and translation require the relevant model files to be downloaded first."
+      },
+      {
+        "title": "Contact",
+        "content": "For support or questions about these terms, email team@rezonating.app."
+      }
+    ],
+    "lastUpdated": "November 23, 2026"
+  }
+}
