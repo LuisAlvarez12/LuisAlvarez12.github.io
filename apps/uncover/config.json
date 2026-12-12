@@ -77,19 +77,47 @@
         ]
     },
     "privacyPolicy": {
-        "lastUpdated": "March 21, 2026",
+        "lastUpdated": "December 12, 2026",
         "sections": [
             {
-                "title": "Overview",
-                "content": "Your privacy is important to us. This policy explains what information Uncover: Ebook Reader collects, how it is used, and your rights."
+                "title": "About this policy",
+                "content": "Rezonating Apps, LLC provides Uncover. This policy describes how the app and our support team handle information when you use these features. Availability depends on the device and version."
             },
             {
-                "title": "Data Collection",
-                "content": "Please refer to our full privacy policy for details on data collection and usage."
+                "title": "Your content",
+                "content": "Uncover uses files you open or import, including book contents, cover images, filenames and folder references, to display and organize your reading library. Reading positions, lists, tags, bookmarks, saved pages and annotations are stored with the app’s library data."
             },
             {
-                "title": "Contact Us",
-                "content": "If you have questions about this privacy policy, please reach out to the developer."
+                "title": "Access and permissions",
+                "content": "If you select an external folder, Uncover can retain permission to reopen it. Your provider handles any cloud downloads. Device authentication returns an unlock result to Uncover, without biometric templates. App and library locks restrict access inside Uncover. They do not encrypt your original documents."
+            },
+            {
+                "title": "Connected services and sharing",
+                "content": "When you choose Remote Library, a Mac running Uncover can make library information and book data available to connected devices on your local network. Pages and offline copies can remain on those devices. Use a trusted network and turn off hosting when finished."
+            },
+            {
+                "title": "Exports and backups",
+                "content": "If you share or export material, the apps, providers and people you choose receive it. System backups may include local data. Apple and any storage provider you select handle their services under their privacy terms."
+            },
+            {
+                "title": "Purchases",
+                "content": "Apple processes payments. RevenueCat processes an app user identifier, purchase history, entitlement status and technical information so we can offer purchases, verify access, restore purchases and review subscription or purchase activity. We do not receive your full card number. See https://www.revenuecat.com/privacy/ and https://www.apple.com/legal/privacy/ for details."
+            },
+            {
+                "title": "Diagnostics and support",
+                "content": "If you allow diagnostic sharing, Apple can provide technical reports such as crash details, system version and device model. We use these to investigate issues. Emailing support provides us with your address, message and attachments. Please leave out passwords, private files and payment details."
+            },
+            {
+                "title": "Retention and removal",
+                "content": "Remove imported documents, saved pages and offline copies where stored. Check the underlying folder separately before changing original files. Closing a remote connection does not erase copies already saved elsewhere. Removing the app may remove local data. It does not remove separate backups or exports. We retain support correspondence as needed to handle the request and meet recordkeeping obligations. Providers may retain transaction records for purchase administration and legal obligations."
+            },
+            {
+                "title": "Your choices",
+                "content": "Change permissions through device settings. We cannot retrieve content stored exclusively on your device. For access, correction, deletion or withdrawal requests concerning information we control, email team@rezonating.app with the app name. We may need to verify your request. A parent or guardian can contact us about information a child sent to support."
+            },
+            {
+                "title": "Contact and changes",
+                "content": "We update this page when our practices change. Contact Rezonating Apps, LLC at team@rezonating.app for questions or help."
             }
         ]
     },

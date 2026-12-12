@@ -76,19 +76,51 @@
         ]
     },
     "privacyPolicy": {
-        "lastUpdated": "March 21, 2026",
+        "lastUpdated": "December 12, 2026",
         "sections": [
             {
-                "title": "Overview",
-                "content": "Your privacy is important to us. This policy explains what information Cabinit: Private Photo Vault collects, how it is used, and your rights."
+                "title": "About this policy",
+                "content": "Rezonating Apps, LLC provides Cabinit. This policy describes how the app and our support team handle information when you use these features. Availability depends on the device and version."
             },
             {
-                "title": "Data Collection",
-                "content": "Please refer to our full privacy policy for details on data collection and usage."
+                "title": "Your content",
+                "content": "Cabinit keeps the photos, videos, documents, notes, audio, links and folders you add in the app’s storage on your device. It uses titles, thumbnails, timestamps and preferences to organize, search, preview and play items. Shared imports can include link information and events from the share extension. Check for other copies in Photos, Files and backups."
             },
             {
-                "title": "Contact Us",
-                "content": "If you have questions about this privacy policy, please reach out to the developer."
+                "title": "Access and permissions",
+                "content": "Camera, microphone and photo access support scans, recordings, imports and saves. Enabling Intruder Photo can capture an image after a failed unlock. Only use that feature where appropriate and with any necessary permissions. Apple handles biometric authentication and returns a result. Your device’s biometric templates are unavailable to Cabinit."
+            },
+            {
+                "title": "Break-in reports",
+                "content": "If you enable alerts, the app can store a report of failed attempts on the device. A report can include the time, reason, guessed PIN, emoji or recovery key, and a photo if capture is enabled and authorized. Treat reports as sensitive. You can remove reports and their associated photos in the app."
+            },
+            {
+                "title": "Connected services and sharing",
+                "content": "When you browse or download, the websites and services you contact receive the requests, including your IP address and the information you submit. Browser data such as history and bookmarks can remain in the app. Clearing local data does not remove records from a site you visited."
+            },
+            {
+                "title": "Exports and backups",
+                "content": "If you share or export material, the apps, providers and people you choose receive it. System backups may include local data. Apple and any storage provider you select handle their services under their privacy terms."
+            },
+            {
+                "title": "Purchases",
+                "content": "Apple processes payments. RevenueCat processes an app user identifier, purchase history, entitlement status and technical information so we can offer purchases, verify access, restore purchases and review subscription or purchase activity. We do not receive your full card number. See https://www.revenuecat.com/privacy/ and https://www.apple.com/legal/privacy/ for details."
+            },
+            {
+                "title": "Diagnostics and support",
+                "content": "If you allow diagnostic sharing, Apple can provide technical reports such as crash details, system version and device model. We use these to investigate issues. Emailing support provides us with your address, message and attachments. Please leave out passwords, private files and payment details."
+            },
+            {
+                "title": "Retention and removal",
+                "content": "Review your files before deleting them. Empty the app’s trash to remove items there sooner. Timed deletion, lost access and device removal can make content unavailable to you. Keep independent copies of anything you need. Removing the app may remove local data. It does not remove separate backups or exports. We retain support correspondence as needed to handle the request and meet recordkeeping obligations. Providers may retain transaction records for purchase administration and legal obligations."
+            },
+            {
+                "title": "Your choices",
+                "content": "Change permissions through device settings. We cannot retrieve content stored exclusively on your device. For access, correction, deletion or withdrawal requests concerning information we control, email team@rezonating.app with the app name. We may need to verify your request. A parent or guardian can contact us about information a child sent to support."
+            },
+            {
+                "title": "Contact and changes",
+                "content": "We update this page when our practices change. Contact Rezonating Apps, LLC at team@rezonating.app for questions or help."
             }
         ]
     },
