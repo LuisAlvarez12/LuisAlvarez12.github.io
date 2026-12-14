@@ -8,12 +8,12 @@ const origin = 'https://rezonating.app'
 const order = ['lathe','uncover','mica','cabinit','peely','nova']
 const priority = a => order.includes(a.slug) ? order.indexOf(a.slug) : order.length
 const live = apps.filter(a=>!a.preview).sort((a,b)=>priority(a)-priority(b))
-const previews = apps.filter(a=>a.preview)
+const gamePreviews = apps.filter(a=>a.preview && a.kind==='game' && !a.unlisted)
 const groupByKind = (list,kind)=>list.filter(a=>a.kind===kind)
 const available = groupByKind(live,'app')
 const groups = [['app','Apps'],['game','Games']]
 function menuGroup([kind,name]) {
-  const items = groupByKind([...live,...previews],kind)
+  const items = groupByKind([...live,...gamePreviews],kind)
   return items.length ? `<a class="menu-category" href="/#${kind}s">${name} →</a>${items.map(a=>`<a href="${a.url}">${icon(a,32)}${e(a.name)}<small>${e(a.preview?'Preview':a.category)}</small></a>`).join('')}` : ''
 }
 function shelf(list,heading) {
@@ -74,10 +74,10 @@ ${Object.entries(alternates).map(([l,p])=>`<link rel="alternate" hreflang="${l}"
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="/assets/favicon.png">
 <link rel="stylesheet" href="/css/style.css?v=7">
-<link rel="stylesheet" href="/css/discovery.css?v=2">
+<link rel="stylesheet" href="/css/discovery.css?v=3">
 ${meta}
 ${schema?`<script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org',...schema}).replaceAll('<','\\u003c')}</script>`:''}
-<script defer src="/js/site.js?v=2"></script>
+<script defer src="/js/site.js?v=3"></script>
 </head>
 <body class="${home?'home-page':a?.preview?'in-development':''}"${a?' data-product="'+a.slug+'"':''}>
 ${nav()}
@@ -108,12 +108,12 @@ const micaPicks=[
   {app:'mica',slug:'mcp-connect',title:'Connect an agent to Mica on Mac'}
 ]
 function home() {
-  page('/','Apps and games for Apple devices | Rezonating Apps','Explore independent apps and games for Apple devices. Play records, read comics and make stickers, or preview Butterfry and Hordes of Chaos.',`
+  page('/','Apps and games for Apple devices | Rezonating Apps','Explore independent apps and games for Apple devices. Play records, read comics and make stickers, or preview Butterfry.',`
 <header class="hero"><div class="hero-stars" id="hero-stars" aria-hidden="true"></div>
 <div class="hero-inner"><div class="hero-content">
 <h1 class="hero-title">Building <span class="gradient-text">Rezonating</span> Experiences</h1>
 <p>Independent apps and games for iPhone, iPad, Mac and Apple Vision Pro.</p>
-<div class="browse-links"><a href="#apps" class="browse">Apps ↓</a><a href="#games" class="browse">Games ↓</a></div></div>
+</div>
 ${fs.readFileSync('content/galaxy.html','utf8')}</div></header>
 <div class="wrap chunk" id="catalog">
 <nav class="catalog-tabs" aria-label="Browse by product type">
@@ -127,14 +127,11 @@ ${fs.readFileSync('content/galaxy.html','utf8')}</div></header>
 <label>Category <select id="group"><option value="">All categories</option>${[...new Set(available.map(a=>a.collection))].map(x=>`<option>${e(x)}</option>`).join('')}</select></label></div></div>
 <p id="results" role="status"></p>
 <div class="tiles">${available.map(card).join('\n')}</div></section>
-${shelf(groupByKind(previews,'app'),'Apps in development')}
 </div>
 <div id="games">
 ${shelf(groupByKind(live,'game'),'Available games')}
-${shelf(groupByKind(previews,'game'),'Games in development')}
+${shelf(gamePreviews,'Games in development')}
 </div></div>
-<section class="wrap chunk"><div class="row"><h2>Try a project</h2><a href="/guides/">All guides →</a></div>
-${guideList([guides[0],guides[1],micaPicks[0],...guides.slice(3)])}</section>
 <section class="wrap chunk"><h2>Need help with an app or game?</h2><p>${link('/support.html','Find support')} or email <a href="mailto:team@rezonating.app">team@rezonating.app</a>.</p></section>`,
   {home:true,schema:org,meta:'<script defer src="/js/galaxy.js?v=5"></script>'})
 }
@@ -220,7 +217,7 @@ function policies() {
   if(new Set(items.map(a=>a.slug)).size!==items.length) throw Error('Duplicate support or policy slug')
   const help=items.map(a=>{
     const topic=guides.find(g=>g.app===a.slug)
-    return `<section id="${a.slug}"><h2>${e(a.name)}</h2>
+    return `<section id="${a.slug}"${a.unlisted?' class="direct-support"':''}><h2>${e(a.name)}</h2>
     ${(a.supportTopics || []).map(t=>`<h3>${e(t.title)}</h3><p>${e(t.content)}</p>`).join('')}
     ${topic?`<p>${e(topic.help)}</p>${link(guideUrl(topic),topic.title+' →')}`:''}
     ${a.docs?link('/guides/mica/','Mica documentation →'):''}
@@ -231,7 +228,7 @@ function policies() {
   page('/support.html','App and game support | Rezonating Apps','Contact the team for app and game support, purchase help and troubleshooting on iPhone, iPad, Mac and Apple Vision Pro.',`<article class="prose wrap"><h1>App and game support</h1>
     <p>Email <a href="mailto:team@rezonating.app">team@rezonating.app</a> with the app name, app version, device, operating system and what happened. Leave out PINs, passwords, payment details and private files.</p>
     <p>For purchases, try Restore Purchases with the Apple Account you used. For billing or refunds, see <a href="https://reportaproblem.apple.com/">Apple purchase support</a>.</p>
-    <div class="actions">${items.map(a=>link('#'+a.slug,a.name)).join('')}</div>${help}</article>`)
+    <div class="actions">${items.filter(a=>!a.unlisted).map(a=>link('#'+a.slug,a.name)).join('')}</div>${help}</article>`)
   for(const [kind,key,label] of [['privacy','privacyPolicy','Privacy policy'],['terms','termsAndConditions','Terms of use']]) {
     for(const a of items) {
       const doc=a[key]
@@ -254,7 +251,7 @@ function policies() {
   }
 }
 function legacy(file,title,items) {
-  const links=items.map(([slug,name,url])=>`<li><a data-slug="${slug}" href="${url}">${e(name)}</a></li>`).join('')
+  const links=items.map(([slug,name,url])=>bySlug[slug]?.unlisted ? `<li hidden><a data-slug="${slug}" href="${url}"></a></li>` : `<li><a data-slug="${slug}" href="${url}">${e(name)}</a></li>`).join('')
   write(file,`<!doctype html><html lang="en"><head><meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1"><title>${title} | Rezonating Apps</title>
     <link rel="stylesheet" href="/css/style.css"><link rel="stylesheet" href="/css/discovery.css">

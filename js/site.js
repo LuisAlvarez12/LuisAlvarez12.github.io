@@ -63,7 +63,7 @@
                 requestAnimationFrame(() => list.scrollIntoView({block: 'start', behavior: 'instant'}))
             }
         }
-        for (const link of document.querySelectorAll('.browse-links a, .menu-category, .end a')) {
+        for (const link of document.querySelectorAll('.menu-category, .end a')) {
             if (!links.some(tab => tab.hash === link.hash)) continue
             link.addEventListener('click', event => {
                 if (event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return
