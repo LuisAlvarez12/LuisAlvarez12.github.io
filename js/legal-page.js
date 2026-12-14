@@ -35,7 +35,7 @@
 
     // ---- Determine page type (terms or privacy) ----
     const basePath = getBasePath();
-    const slug = getParam('id');
+    const slug = getParam('id') || (window.location.pathname === '/terms' ? 'cabinit' : null);
     const pagePath = window.location.pathname;
     const isPrivacy = pagePath.includes('privacy');
     const pageType = isPrivacy ? 'privacy' : 'terms';
