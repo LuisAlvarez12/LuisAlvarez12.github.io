@@ -1,0 +1,83 @@
+{
+  "name": "Prune",
+  "privacyPolicy": {
+    "lastUpdated": "December 12, 2026",
+    "sections": [
+      {
+        "title": "About this policy",
+        "content": "Rezonating Apps, LLC provides Prune. This policy describes how the app and our support team handle information when you use these features. Availability depends on the device and version. The free and paid versions of Prune are ad-free. Prune does not require a Prune account or track you across apps."
+      },
+      {
+        "title": "Your content",
+        "content": "Prune uses the photos and videos you make available to build a feed of your memories. Photo analysis, likes, notes, saved memories, the Prune Trash queue, estimated cleanup totals, feed time and share history are processed and recorded on the device. Prune does not upload photos or videos for analysis."
+      },
+      {
+        "title": "Access and permissions",
+        "content": "You can allow access to selected photos and videos and change that access in system settings. Moving an item into Prune Trash stages it for review. Photos asks you to confirm before deleting files from your library. Your Photos and iCloud settings govern how a confirmed deletion applies across devices."
+      },
+      {
+        "title": "Connected services and sharing",
+        "content": "Apple Photos may retrieve originals through iCloud Photos. Optional music playback uses Apple Music and follows your Apple permissions and account settings.\nWhen you choose to share a photo, video or postcard, the destination you select receives it through Apple’s share sheet or Messages. Quick sharing stores the contacts you choose on your device. When the in-app Messages composer reports that a message was sent, Prune records the recipient’s display name and the time locally. Prune does not read your Messages inbox or retrieve delivery or read receipts."
+      },
+      {
+        "title": "Exports and backups",
+        "content": "System backups may include local app data. Apple and any storage or sharing provider you choose handle the content they receive under their own privacy terms."
+      },
+      {
+        "title": "Purchases",
+        "content": "Apple processes payments and manages subscriptions. RevenueCat uses an anonymous app identifier, purchase history, entitlement status and technical information to display products, verify transactions, restore access and report purchase activity. Prune does not send your photos, contacts, messages, feed time or share history to RevenueCat. Manage monthly renewal in your Apple Account and restore eligible purchases with the Apple Account you used. See https://www.revenuecat.com/privacy/ and https://www.apple.com/legal/privacy/ for details."
+      },
+      {
+        "title": "Diagnostics and support",
+        "content": "If you allow diagnostic sharing, Apple can provide technical reports such as crash details, system version and device model. We use these to investigate issues. Emailing support provides us with your address, message and attachments. Please leave out passwords, private files and payment details."
+      },
+      {
+        "title": "Retention and removal",
+        "content": "Clear your Prune share history in Activity and remove saved quick-share contacts in Prune’s sharing settings. Manage photo originals, Recently Deleted, and cloud storage in Photos and iCloud. Removing Prune can remove its local data, while separate exports and backups may remain. We retain support correspondence as needed to handle the request and meet recordkeeping obligations. Providers may retain transaction records for purchase administration and legal obligations."
+      },
+      {
+        "title": "Your choices",
+        "content": "Change permissions through device settings. We cannot retrieve content stored exclusively on your device. For access, correction, deletion or withdrawal requests concerning information we control, email team@rezonating.app with the app name. We may need to verify your request. A parent or guardian can contact us about information a child sent to support."
+      },
+      {
+        "title": "Contact and changes",
+        "content": "We update this page when our practices change. Contact Rezonating Apps, LLC at team@rezonating.app for questions or help."
+      }
+    ]
+  },
+  "termsAndConditions": {
+    "lastUpdated": "December 12, 2026",
+    "sections": [
+      {
+        "title": "Using the app",
+        "content": "Prune is provided by Rezonating Apps, LLC. The App Store terms and applicable app license govern your use. Apple’s standard license is available at https://www.apple.com/legal/internet-services/itunes/dev/stdeula/."
+      },
+      {
+        "title": "Your work",
+        "content": "Use material you have permission to access, copy and share. Check exports and permissions before sending anything to others. Keep a separate backup of important files."
+      },
+      {
+        "title": "Support",
+        "content": "For help, email team@rezonating.app with the app name and device model."
+      }
+    ]
+  },
+  "supportTopics": [
+    {
+      "title": "Choose which photos Prune can see",
+      "content": "Open Prune’s Settings and find Photos. You can grant access to your library or choose specific photos. To change an earlier choice, open Prune in your device’s system settings."
+    },
+    {
+      "title": "Review or restore items in Trash",
+      "content": "Open Clean, then Trash. You can restore items there before approving deletion. Photos asks you to confirm when you delete items from your library. Confirmed deletions can affect devices that sync with iCloud Photos."
+    },
+    {
+      "title": "Restore Prune Pro or manage renewal",
+      "content": "In Prune, open Settings, then Premium and choose Restore Purchase. Use the Apple Account you used for the purchase. Manage monthly renewal in your Apple Account’s subscriptions."
+    },
+    {
+      "title": "Clear your share history",
+      "content": "Open Activity, then Share history. Choose Clear share history to remove its entries from Prune. Messages you already sent remain in Messages."
+    }
+  ]
+}

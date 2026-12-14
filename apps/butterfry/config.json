@@ -1,0 +1,215 @@
+{
+  "name": "Butterfry",
+  "kind": "game",
+  "inDevelopment": true,
+  "subtitle": "Steer melting butter into every corner, flip it to the next pan or try a timed toss.",
+  "description": "A heart-shaped pan has a tricky little notch. Leave it dry and you can still clear the stage, but covering that last patch can earn you a better score. Choose how much butter to cut, steer it into the corners, and decide when to flip it across to the next pan. Every pat keeps melting, even the ones you leave behind.\n\nFor a quicker round, switch to Tossing. You have 45 seconds to thread a shot past moving obstacles and catch a cup just as its lid opens. Practice a layout without the clock, then go back for another try.\n\nButterfry is in development for iPhone and iPad. These screenshots show the game in progress.",
+  "icon": "icon.png",
+  "coverImage": "screenshots/heart.jpg",
+  "supportUrl": "apps/butterfry/support.html",
+  "accentColor": "#ffbc42",
+  "tags": [
+    "Games",
+    "Arcade",
+    "Casual"
+  ],
+  "platforms": [
+    "iphone",
+    "ipad"
+  ],
+  "stats": [
+    {
+      "label": "Frying stages",
+      "value": "210"
+    },
+    {
+      "label": "Tossing stages",
+      "value": "110"
+    },
+    {
+      "label": "Butters to collect",
+      "value": "39"
+    },
+    {
+      "label": "Original tunes",
+      "value": "30"
+    }
+  ],
+  "screenshots": [
+    "screenshots/heart-phone.jpg",
+    "screenshots/cut.jpg",
+    "screenshots/flip.jpg",
+    "screenshots/slide.jpg",
+    "screenshots/sink.jpg",
+    "screenshots/practice.jpg",
+    "screenshots/collection.jpg"
+  ],
+  "screenshotSets": [
+    {
+      "platform": "iphone",
+      "images": [
+        "screenshots/heart-phone.jpg",
+        "screenshots/cut.jpg",
+        "screenshots/flip.jpg",
+        "screenshots/slide.jpg",
+        "screenshots/sink.jpg",
+        "screenshots/practice.jpg",
+        "screenshots/collection.jpg"
+      ]
+    },
+    {
+      "platform": "ipad",
+      "images": [
+        "screenshots/three.jpg",
+        "screenshots/picker.jpg",
+        "screenshots/flight.jpg",
+        "screenshots/wide.jpg",
+        "screenshots/rainbow.jpg"
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "eyebrow": "Frying",
+      "title": "One stick, three hot pans",
+      "description": "A thick slice lasts longer. A thin one leaves more in reserve. Each pan has its own coverage target, so a flip at the right moment can rescue a dry corner.",
+      "bullets": [
+        "Drag to steer, tilt your device, or use both.",
+        "Ride a chute down to the next burner.",
+        "Catch a flip in a new pan for bonus points."
+      ],
+      "image": "screenshots/three.jpg",
+      "device": "ipad"
+    },
+    {
+      "eyebrow": "Tossing",
+      "title": "Catch the lid on the way up",
+      "description": "Pick a cup and lead your shot. A center hit is worth more than one at the rim. The stick refills, but the clock keeps running while you cut.",
+      "bullets": [
+        "Watch the lids and moving obstacles.",
+        "Adjust throwing resistance in Practice.",
+        "Try a difficult layout without spending coins."
+      ],
+      "image": "screenshots/practice.jpg",
+      "device": "iphone"
+    },
+    {
+      "eyebrow": "Collection",
+      "title": "Find your favorite squish",
+      "description": "Hold and pull a block to hear it stretch, then let go. Collect new textures, colors and sounds with coins you earn in play. Set the order of up to eight butters for your next round.",
+      "image": "screenshots/rainbow.jpg",
+      "device": "ipad"
+    }
+  ],
+  "features": [
+    {
+      "icon": "🍳",
+      "title": "Butter School",
+      "description": "Learn to steer and flip without a timer. Replay the lessons from Settings."
+    },
+    {
+      "icon": "💗",
+      "title": "Pink Heart",
+      "description": "Reach 875 points on Frying stage 4 to bring Pink Heart Butter home."
+    },
+    {
+      "icon": "🎵",
+      "title": "A kitchen in rhythm",
+      "description": "Listen for the percussion to change as the round heats up. Music and effects have separate controls."
+    }
+  ],
+  "privacyPolicy": {
+    "lastUpdated": "December 13, 2026",
+    "sections": [
+      {
+        "title": "Who runs Butterfry",
+        "content": "Rezonating Apps, LLC makes Butterfry. This policy describes the game for iPhone and iPad. You can play without creating a Butterfry account. Contact team@rezonating.app with privacy questions."
+      },
+      {
+        "title": "Progress and controls",
+        "content": "The game stores stage results, rewards, coins, collection choices, progress through lessons, gift dates, review request history, purchase status and preferences on your device. It reads your language preferences to display the interface. If you choose tilt controls, motion readings steer the butter. Calibration values are saved locally. You can switch to on-screen controls at any time. The game also keeps a local count of consecutive campaign wins to decide when to show the Lifetime Pass. A loss resets this count. Practice leaves it unchanged."
+      },
+      {
+        "title": "Purchases and restoration",
+        "content": "On iOS, Butterfry uses Apple and RevenueCat to check which purchases are active and to restore them. These checks can run when you open the game. RevenueCat uses an app-specific customer identifier and processes purchase history, product and transaction identifiers, receipt information and technical information such as the app and operating system version. This lets the game recognize a purchase, apply its benefits and respond to refunds. Apple handles payment details. Butterfry does not ask you to enter a card number.\nRestoring a purchase does not transfer a local game save. Apple and RevenueCat process information according to their own privacy terms and our agreements with them. You can read their policies at https://www.apple.com/legal/privacy/ and https://www.revenuecat.com/privacy."
+      },
+      {
+        "title": "Advertising and reviews",
+        "content": "The public game does not display third-party ads. Our development builds include a separate advertising test tool. A system review request is handled by Apple. The game remembers when it made a request, but cannot tell whether you wrote a review."
+      },
+      {
+        "title": "Support and external pages",
+        "content": "If you email us, we receive your address and whatever details or attachments you include. We use them to troubleshoot and respond. Please leave out passwords, payment information and private files. Opening a link in the game takes you to a website or to Apple. Those services receive the connection information needed to deliver the page. You can read the in-game privacy notice in Settings and open Apple’s license from Terms of Use."
+      },
+      {
+        "title": "Retention and your choices",
+        "content": "Local progress stays on the device until you reset progress or remove the app. Recovery files and operating system backups may outlast a reset. Removing the app with its data clears its local files. Device backups are managed separately in your Apple settings. A progress reset does not cancel purchases or delete transaction records.\nWe keep support correspondence as needed to resolve requests and maintain necessary records. Transaction data is retained as needed for restoration, fraud prevention, refunds and legal obligations. To request access, correction or deletion of information we hold, or to withdraw consent where applicable, contact team@rezonating.app. Tell us you are asking about Butterfry. We may need to verify a request, and some transaction records may need to be retained."
+      },
+      {
+        "title": "Children and changes",
+        "content": "A parent or guardian can contact us about information a child has provided. We will update this page if the way Butterfry handles information changes."
+      }
+    ]
+  },
+  "termsAndConditions": {
+    "lastUpdated": "December 13, 2026",
+    "sections": [
+      {
+        "title": "Playing Butterfry",
+        "content": "Butterfry is a game by Rezonating Apps, LLC. For copies obtained through the App Store, the Apple Standard Licensed Application End User License Agreement applies unless a different license is presented in the store. These notes explain how progress, rewards and optional purchases work. Read Apple’s standard license at https://www.apple.com/legal/internet-services/itunes/dev/stdeula/."
+      },
+      {
+        "title": "Progress and coins",
+        "content": "Stage scores, earned coins and unlocked designs are part of the local game save. Coins have no cash value and cannot be transferred or redeemed for money. Each score tier pays once. Replaying a stage can earn tiers you have yet to reach. Seasonal availability may change."
+      },
+      {
+        "title": "Free stages and the Lifetime Pass",
+        "content": "Frying stages 1–105 and Tossing stages 1–55 are free. The optional Lifetime Pass is a one-time purchase with no subscription. It adds Frying stages 106–210 and Tossing stages 56–110. You still progress through the stages by playing. Apple shows the price in your region and asks you to confirm the purchase."
+      },
+      {
+        "title": "What the pass includes",
+        "items": [
+          "2× coins on new stage reward tiers and daily gifts while the pass is active. Your existing balance and past rewards stay the same. Scores and the Tossing multiplier are unchanged.",
+          "Gold Butter and all 13 seasonal butter styles year-round.",
+          "All 8 app icons."
+        ]
+      },
+      {
+        "title": "When you see the offer",
+        "content": "Open Lifetime Pass on Home or in Settings. You can also see the offer after the first lessons, when you select pass content and after every three consecutive campaign wins across Frying and Tossing. A loss starts the count over. Practice does not count. You can close the offer and continue playing the free stages."
+      },
+      {
+        "title": "Restore a purchase",
+        "content": "Connect to the internet and use the Apple Account that bought the pass. Choose Restore purchase on the Lifetime Pass screen. No second purchase is required. A refund or revocation can remove pass benefits. Items you unlocked with coins stay in your local save. Apple handles billing and refund requests at https://reportaproblem.apple.com/."
+      },
+      {
+        "title": "Device changes and loss of progress",
+        "content": "Deleting the game, resetting progress or changing devices can remove your local progress. A store receipt can restore eligible purchases but cannot reconstruct coins, scores or earned items. Contact us before deleting the app if you are having trouble with a save."
+      },
+      {
+        "title": "Help and rights",
+        "content": "For support, email team@rezonating.app. These terms do not limit rights you have under applicable consumer law."
+      }
+    ]
+  },
+  "seoTitle": "Butterfry arcade game for iPhone and iPad | Preview",
+  "headline": "Coat the pan. Beat the clock.",
+  "category": "Kitchen arcade game",
+  "access": "These iPhone and iPad screenshots show the game in development.",
+  "collection": "Preview",
+  "metaDescription": "Steer melting butter into every corner, flip it to the next pan or try a timed toss. In development for iPhone and iPad.",
+  "captions": {
+    "screenshots/heart-phone.jpg": "Butter melting in a heart-shaped pan",
+    "screenshots/cut.jpg": "Cutting a slice",
+    "screenshots/flip.jpg": "Flipping between pans",
+    "screenshots/slide.jpg": "Sliding across the stove",
+    "screenshots/sink.jpg": "Aiming a toss",
+    "screenshots/practice.jpg": "Retrying a practice shot",
+    "screenshots/collection.jpg": "Collectible butter selection",
+    "screenshots/three.jpg": "Three pans on iPad",
+    "screenshots/picker.jpg": "Choosing a slice",
+    "screenshots/flight.jpg": "Butter in flight",
+    "screenshots/wide.jpg": "Tossing practice",
+    "screenshots/rainbow.jpg": "The butter collection on iPad"
+  }
+}

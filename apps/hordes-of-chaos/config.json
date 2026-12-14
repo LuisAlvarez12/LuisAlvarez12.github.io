@@ -1,0 +1,202 @@
+{
+  "name": "Hordes of Chaos",
+  "kind": "game",
+  "inDevelopment": true,
+  "category": "Squad action game",
+  "collection": "Action",
+  "seoTitle": "Hordes of Chaos | Squad action for iPhone and iPad",
+  "metaDescription": "Preview Hordes of Chaos for iPhone and iPad. Follow an eight-phase siege, switch between fighters and practice in nine optional drills.",
+  "headline": "Can you get the squad through the city gate?",
+  "subtitle": "Switch fighters, protect the relay and link three Burst abilities as you lead your squad across the city.",
+  "description": "Start with Break the Siege. The eight phases take you from Tenement Row to the City Gate. Keep the relay running at Night-Market Alley and you’ll buy time when the convoy arrives. Stop it early enough and fewer escorts reach the gate.\n\nChoose a squad of one to five. Tap a portrait to change fighters. Link Burst I, II and III for a full chain. Between phases, decide whether the next stretch calls for more health, stronger cover or a head start on the next Burst.\n\nFor a shorter session, open Operation record and choose an assignment. Training lets you try your current squad without replacing a campaign checkpoint.",
+  "access": "In development. These images show a work in progress. There is no public download yet.",
+  "icon": "icon.png",
+  "coverImage": "screenshots/umbra.png",
+  "supportUrl": "support.html#hordes-of-chaos",
+  "accentColor": "#57f7ec",
+  "tags": [
+    "Games",
+    "Action",
+    "Squad"
+  ],
+  "platforms": [
+    "iphone",
+    "ipad"
+  ],
+  "stats": [
+    {
+      "label": "Campaigns",
+      "value": "20"
+    },
+    {
+      "label": "Campaign phases",
+      "value": "200"
+    },
+    {
+      "label": "Fighters",
+      "value": "7"
+    },
+    {
+      "label": "Training drills",
+      "value": "9"
+    }
+  ],
+  "screenshots": [
+    "screenshots/siege.png",
+    "screenshots/squad.png",
+    "screenshots/campaign.png",
+    "screenshots/umbra.png",
+    "screenshots/mangrove.png",
+    "screenshots/glass.png",
+    "screenshots/supply.png",
+    "screenshots/training.png"
+  ],
+  "screenshotSets": [
+    {
+      "platform": "iphone",
+      "images": [
+        "screenshots/siege.png",
+        "screenshots/squad.png",
+        "screenshots/campaign.png",
+        "screenshots/umbra.png",
+        "screenshots/mangrove.png",
+        "screenshots/glass.png",
+        "screenshots/supply.png",
+        "screenshots/training.png"
+      ]
+    }
+  ],
+  "captions": {
+    "screenshots/siege.png": "Trace the eight phases of Break the Siege from Tenement Row to the City Gate.",
+    "screenshots/squad.png": "Check a three-fighter formation and its Burst order before deploying.",
+    "screenshots/campaign.png": "Choose a campaign from the city, glacier and desert routes.",
+    "screenshots/mangrove.png": "Watch the mission unfold from behind cover in Monsoon Mangrove.",
+    "screenshots/glass.png": "Scout the clockwork library of Glass Meridian in first person.",
+    "screenshots/supply.png": "Choose supplies for the next phase.",
+    "screenshots/training.png": "Replay lessons or compare personal drill times in Training.",
+    "screenshots/umbra.png": "Set the pace on Umbra Platform with a three-fighter squad in Neon Anime mode."
+  },
+  "highlights": [
+    {
+      "eyebrow": "Formation",
+      "title": "Who gets the high ground?",
+      "description": "Set a Vantage position before the mission. During play, switch to a teammate or ask the squad to duck together.",
+      "bullets": [
+        "Check which Burst stages the squad covers.",
+        "Save a favorite formation to use again."
+      ],
+      "image": "screenshots/squad.png",
+      "device": "iphone"
+    },
+    {
+      "eyebrow": "Campaign",
+      "title": "The longer way home",
+      "description": "A full campaign lasts ten phases. Take a shorter route through the same places, then return for the medals you missed.",
+      "bullets": [
+        "Read the next objective before deploying.",
+        "Compare your best scores by squad size."
+      ],
+      "image": "screenshots/campaign.png",
+      "device": "iphone"
+    }
+  ],
+  "features": [
+    {
+      "title": "Two views",
+      "description": "Switch between first person and the view behind your fighter. In first person, scout from cover and tap Ready when you want to act."
+    },
+    {
+      "title": "Stories between missions",
+      "description": "Follow the last order at a shuttered counter or see both banks of the river through different eyes."
+    },
+    {
+      "title": "Room to practice",
+      "description": "Replay the opening lessons or try nine drills. Saving personal drill times is optional."
+    },
+    {
+      "title": "Comfort settings",
+      "description": "Adjust interface size, motion, flashes, haptics and the sound mix independently."
+    }
+  ],
+  "supportTopics": [
+    {
+      "title": "Continue a mission",
+      "content": "Choose Continue at Home to return to your checkpoint. Leaving during a phase restarts that phase. If you see Replace saved run, choose Cancel to keep the current checkpoint."
+    },
+    {
+      "title": "Practice or change the view",
+      "content": "Open Campaign, then Operation record and Training. During play, tap the camera control to switch views. In first person, Cover controls your fighter. Team Duck is a separate squad order."
+    },
+    {
+      "title": "Adjust performance",
+      "content": "Open Settings and try the 30 FPS limit if the device gets warm. Your device can also reduce its frame rate. Reduce motion or flashes separately and use the large interface for bigger controls."
+    },
+    {
+      "title": "Protect your progress",
+      "content": "Progress is local. Keep the game installed when troubleshooting. There is no in-game cloud restore. For help, include your version, device model, OS version, campaign, phase and the last action before the problem. Omit personal information from screenshots."
+    }
+  ],
+  "privacyPolicy": {
+    "lastUpdated": "December 12, 2026",
+    "sections": [
+      {
+        "title": "Who runs the game",
+        "content": "Rezonating Apps, LLC develops Hordes of Chaos for iPhone and iPad. This policy describes the current in-development game. You can play without an account or an internet connection. Email team@rezonating.app with questions about your data."
+      },
+      {
+        "title": "What stays on your device",
+        "content": "The game saves campaign checkpoints and a recovery copy, medals, scores, mastery, story progress and choices, squad setups, equipped looks and settings locally. If you turn on drill badges, your best times are saved locally too. The game uses this information to resume play, show your records and restore your preferences. It does not send these saves to us or to a public leaderboard."
+      },
+      {
+        "title": "Controls and performance",
+        "content": "The game processes touch input, screen size and orientation to control play. It uses device performance and thermal information to adjust rendering. The first-person camera is a view inside the game. It does not use your device camera. Game sound and haptics do not require your microphone."
+      },
+      {
+        "title": "Analytics, ads and tracking",
+        "content": "The current game has no advertising, analytics service or cross-app tracking. We do not sell player data. The game uses Unity for rendering, physics, input and audio. Local testing builds can produce diagnostic logs, including frame times, game events and device details. A tester can choose to share diagnostics with support."
+      },
+      {
+        "title": "Apple services and backups",
+        "content": "Apple may process device backups or diagnostics depending on your Apple settings. These are separate from the game’s local save system. See Apple’s privacy policy at https://www.apple.com/legal/privacy/en-ww/"
+      },
+      {
+        "title": "Contacting us and visiting the website",
+        "content": "If you email us, we receive your email address, your message and any attachments you choose to send. We use them to answer your request and investigate the issue. Our email provider processes this correspondence. Avoid sending passwords, identifying images or private files.\nOpening a support or policy page makes a web request. Our website is hosted on GitHub Pages. GitHub receives connection details such as your IP address. More information is available at https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+      },
+      {
+        "title": "Retention and your choices",
+        "content": "You can reset drill times in Training without deleting campaign progress. Replacing a campaign changes the active checkpoint. Deleting the app removes its local data from the device. Offloading the app or retaining device backups can preserve data. We cannot recover local progress for you.\nWe keep support messages as needed to address the request, follow up and meet applicable legal obligations. Email team@rezonating.app to request access, correction or deletion of information you have shared with us."
+      },
+      {
+        "title": "Children and updates",
+        "content": "We do not ask children to provide personal information to play. If a child sent information to support, a parent or guardian can contact team@rezonating.app to request its removal. If the game’s data practices change, we will update this page and its date."
+      }
+    ]
+  },
+  "termsAndConditions": {
+    "lastUpdated": "December 12, 2026",
+    "sections": [
+      {
+        "title": "About this preview",
+        "content": "Hordes of Chaos is in development by Rezonating Apps, LLC. These terms cover this game preview. Features, artwork and availability may change before release. The preview does not grant access to a test build."
+      },
+      {
+        "title": "Playing a test build",
+        "content": "If you receive an authorized copy, use it for personal play and testing under the applicable distribution terms. Do not redistribute development builds or present game artwork, music or other content as your own. These terms do not limit rights granted by applicable law."
+      },
+      {
+        "title": "Progress and updates",
+        "content": "Progress, achievements and cosmetic choices are local to the game. Test updates may change or reset progress. Scores and unlocks are for use in the game and have no cash value. We cannot promise that test progress will carry over to a future release."
+      },
+      {
+        "title": "Comfort and support",
+        "content": "The game includes fast motion and flashing effects. Use the comfort settings or stop playing if you feel uncomfortable. For help or questions about these terms, email team@rezonating.app. Our privacy policy describes how we handle information you send."
+      }
+    ]
+  },
+  "wideScreens": [
+    "screenshots/mangrove.png",
+    "screenshots/glass.png",
+    "screenshots/umbra.png"
+  ]
+}

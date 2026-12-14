@@ -64,6 +64,7 @@
     }
 
     function renderApp(app) {
+        if (app.inDevelopment) document.body.classList.add("in-development");
         // Page title
         document.title = app.name + ' — Rezonating Apps';
 
@@ -122,7 +123,7 @@
         // Platforms
         const platformsEl = document.getElementById('app-platforms');
         if (platformsEl && window.Platforms) {
-            platformsEl.innerHTML = '<span class="app-platforms-label">Available on</span>' + window.Platforms.badges(app);
+            platformsEl.innerHTML = '<span class="app-platforms-label">' + (app.inDevelopment ? 'In development for' : 'Available on') + '</span>' + window.Platforms.badges(app);
         }
 
         // Apply accent color if provided

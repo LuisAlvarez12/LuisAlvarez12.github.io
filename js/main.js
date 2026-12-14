@@ -91,7 +91,7 @@
     function createAppCard(app, index) {
         const card = document.createElement('a');
         card.className = 'app-card';
-        card.href = basePath + 'app.html?id=' + encodeURIComponent(app._slug);
+        card.href = '/apps/' + encodeURIComponent(app._slug) + '/';
 
         const iconPath = basePath + 'apps/' + app._slug + '/' + (app.icon || 'icon.png');
         const coverPath = app.coverImage

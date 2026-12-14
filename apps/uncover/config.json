@@ -1,97 +1,158 @@
 {
-    "name": "CBZ, CBR Comic Reader: Uncover",
-    "subtitle": "Read CBZ, CBR, PDF, and EPUB. Comics, manga, novels — all in one app.",
-    "description": "READ CBZ, CBR, EPUB & PDF. BUILD A LIBRARY THAT FEELS LIKE YOURS.\n\nBring the comics, manga, graphic novels, ebooks, and documents you already own. Uncover turns your files into a beautiful, organized reading library on iPhone, iPad, and Mac—ready whenever you want to read offline.\n\nYOUR FILES. FOUR ESSENTIAL FORMATS.\n\n• Open CBZ and CBR comic books.\n• Read EPUB ebooks in a clean, scrollable chapter view.\n• Open PDF books, comics, magazines, and documents.\n• Import from Files or Finder, open files with Uncover, drag and drop, or connect folder-backed libraries.\n\nCOMIC AND MANGA READING, YOUR WAY\n\nChoose the clean standard reader for CBZ, CBR, and PDF, flip through an animated 2D book, or open a tactile 3D hardcover with page-curl effects. Read one page or a two-page spread, switch between left-to-right and right-to-left manga navigation, zoom into artwork, jump with the page navigator, and set autoplay to keep the story moving.\n\nFor EPUB, enjoy a dedicated live chapter reader with selectable, scrollable text.\n\nORGANIZE MORE THAN A FOLDER OF FILES\n\nBuild multiple libraries from the folders you control. Search titles and notes, browse by folder, and filter by tags, rating, page count, reading status, favorites, comments, or recency. Sort by title, date, rating, pages, file size, or last read. Find duplicates without giving up ownership of your originals.\n\nPLAN WHAT TO READ NEXT\n\nMark titles unread, in progress, finished, or Won’t Finish. Add favorites and 1–5 star ratings. Create reading lists with target dates, page progress, and pacing that shows whether you are ahead, on track, or behind.\n\nSAVE THE PAGES THAT STAY WITH YOU\n\nKeep a visual archive of saved pages. Add named bookmarks, document notes, and threaded page comments. With Uncover Pro, export or share rendered pages and add Apple Pencil markup to supported visual formats.\n\nYOUR MAC CAN HOST YOUR SHELF\n\nKeep original files on a Mac and use Remote Library to browse and read them from iPhone or iPad over your private local network. Pin remote books for offline reading. The Mac must be open, awake, and running Uncover while it hosts; Remote Library is not cloud storage.\n\nLOCAL-FIRST AND PERSONAL\n\nYour books stay in libraries and folders you choose. Uncover Pro can add an app PIN, biometric access, and per-library locks to keep selected shelves out of casual view. Locks protect access inside Uncover; they do not encrypt source files.\n\nFREE PREVIEW AND UNCOVER PRO\n\nThe free experience lets you read the first 5 pages of each document and create 1 reading list, 5 tags, 5 saved pages, and 5 bookmarks. Uncover Pro unlocks reading beyond page 5, additional organization, page export and sharing, Apple Pencil markup, app and library security, and premium app icons. Available products, billing periods, prices, and any offers are shown before purchase.\n\nSupported document formats: CBZ, CBR, EPUB, and PDF.\n\nPrivacy Policy:\nhttps://luisalvarez12.github.io/privacy.html?id=uncover\n\nTerms of Use:\nhttps://luisalvarez12.github.io/terms.html?id=uncover",
-    "icon": "icon.png",
-    "coverImage": "screenshots/cover.jpg",
-    "appStoreUrl": "https://apps.apple.com/us/app/cbz-cbr-comic-reader-uncover/id6451499972",
-    "accentColor": "#2563eb",
-    "tags": [
-        "Books",
-        "Productivity"
-    ],
-    "platforms": [
-        "iphone",
-        "ipad",
-        "mac"
-    ],
-    "screenshots": [
-        "screenshots/screen1.jpg",
+  "name": "Uncover",
+  "subtitle": "Read CBZ, CBR, EPUB and PDF files you own. Open a two-page spread, switch manga direction or read an ebook offline.",
+  "description": "Read CBZ, CBR, EPUB and PDF files you own. Open a two-page spread, switch manga direction or read an ebook offline.",
+  "icon": "icon.png",
+  "coverImage": "screenshots/screen2.jpg",
+  "appStoreUrl": "https://apps.apple.com/app/id6451499972",
+  "accentColor": "#2563eb",
+  "tags": [
+    "Books",
+    "Productivity"
+  ],
+  "platforms": [
+    "iphone",
+    "ipad",
+    "mac",
+    "vision"
+  ],
+  "screenshots": [
+    "screenshots/screen2.jpg",
+    "screenshots/screen3.jpg",
+    "screenshots/screen4.jpg",
+    "screenshots/screen5.jpg",
+    "screenshots/screen6.jpg"
+  ],
+  "features": [
+    {
+      "title": "Four formats",
+      "description": "Open comic archives in CBZ or CBR, ebooks in EPUB and documents in PDF."
+    },
+    {
+      "title": "Manga and spreads",
+      "description": "Choose a reading direction and view facing pages together."
+    },
+    {
+      "title": "Remote Library",
+      "description": "Host from an awake Mac running Uncover and browse from an iPhone or iPad on the same network."
+    },
+    {
+      "title": "Reading lists",
+      "description": "Group books by series, add tags and return to saved pages."
+    },
+    {
+      "title": "Library locks",
+      "description": "Pro can restrict access inside the app. Source files retain their original protections."
+    },
+    {
+      "title": "Device differences",
+      "description": "Reading tools vary by version. Check the Vision Pro listing for features available on the headset."
+    }
+  ],
+  "termsAndConditions": {
+    "lastUpdated": "December 12, 2026",
+    "sections": [
+      {
+        "title": "Using the app",
+        "content": "Uncover is provided by Rezonating Apps, LLC. The App Store terms and applicable app license govern your use. Apple’s standard license is available at https://www.apple.com/legal/internet-services/itunes/dev/stdeula/."
+      },
+      {
+        "title": "Your work",
+        "content": "Use material you have permission to access, copy and share. Check exports and permissions before sending anything to others. Keep a separate backup of important files."
+      },
+      {
+        "title": "Access and purchases",
+        "content": "Preview five pages of each document free. Uncover Pro unlocks longer reading, page export, markup and library locks. Apple shows the price, billing period and any trial before purchase. Manage auto-renewing subscriptions in your Apple Account. Removing the app does not cancel a subscription. Restore eligible purchases with the account used to buy them."
+      },
+      {
+        "title": "Support",
+        "content": "For help, email team@rezonating.app with the app name and device model."
+      }
+    ]
+  },
+  "privacyPolicy": {
+    "lastUpdated": "December 12, 2026",
+    "sections": [
+      {
+        "title": "About this policy",
+        "content": "Rezonating Apps, LLC provides Uncover. This policy describes how the app and our support team handle information when you use these features. Availability depends on the device and version."
+      },
+      {
+        "title": "Your content",
+        "content": "Uncover uses files you open or import, including book contents, cover images, filenames and folder references, to display and organize your reading library. Reading positions, lists, tags, bookmarks, saved pages and annotations are stored with the app’s library data."
+      },
+      {
+        "title": "Access and permissions",
+        "content": "If you select an external folder, Uncover can retain permission to reopen it. Your provider handles any cloud downloads. Device authentication returns an unlock result to Uncover, without biometric templates. App and library locks restrict access inside Uncover. They do not encrypt your original documents."
+      },
+      {
+        "title": "Connected services and sharing",
+        "content": "When you choose Remote Library, a Mac running Uncover can make library information and book data available to connected devices on your local network. Pages and offline copies can remain on those devices. Use a trusted network and turn off hosting when finished."
+      },
+      {
+        "title": "Exports and backups",
+        "content": "If you share or export material, the apps, providers and people you choose receive it. System backups may include local data. Apple and any storage provider you select handle their services under their privacy terms."
+      },
+      {
+        "title": "Purchases",
+        "content": "Apple processes payments. RevenueCat processes an app user identifier, purchase history, entitlement status and technical information so we can offer purchases, verify access, restore purchases and review subscription or purchase activity. We do not receive your full card number. See https://www.revenuecat.com/privacy/ and https://www.apple.com/legal/privacy/ for details."
+      },
+      {
+        "title": "Diagnostics and support",
+        "content": "If you allow diagnostic sharing, Apple can provide technical reports such as crash details, system version and device model. We use these to investigate issues. Emailing support provides us with your address, message and attachments. Please leave out passwords, private files and payment details."
+      },
+      {
+        "title": "Retention and removal",
+        "content": "Remove imported documents, saved pages and offline copies where stored. Check the underlying folder separately before changing original files. Closing a remote connection does not erase copies already saved elsewhere. Removing the app may remove local data. It does not remove separate backups or exports. We retain support correspondence as needed to handle the request and meet recordkeeping obligations. Providers may retain transaction records for purchase administration and legal obligations."
+      },
+      {
+        "title": "Your choices",
+        "content": "Change permissions through device settings. We cannot retrieve content stored exclusively on your device. For access, correction, deletion or withdrawal requests concerning information we control, email team@rezonating.app with the app name. We may need to verify your request. A parent or guardian can contact us about information a child sent to support."
+      },
+      {
+        "title": "Contact and changes",
+        "content": "We update this page when our practices change. Contact Rezonating Apps, LLC at team@rezonating.app for questions or help."
+      }
+    ]
+  },
+  "supportUrl": "support.html",
+  "seoTitle": "CBZ, CBR and EPUB reader for Mac and iPad | Uncover",
+  "metaDescription": "Open comics and ebooks you own with Uncover. Preview CBZ, CBR, EPUB and PDF files on Mac, iPhone and iPad and explore offline reading.",
+  "headline": "Open your own comics and ebooks",
+  "category": "Comic and ebook reader",
+  "access": "Preview five pages of each document free. Uncover Pro unlocks longer reading, page export, markup and library locks.",
+  "collection": "Reading",
+  "captions": {
+    "screenshots/screen1.jpg": "Supported comic and ebook formats",
+    "screenshots/screen2.jpg": "A comic open in the reader",
+    "screenshots/screen3.jpg": "Organized covers in a library",
+    "screenshots/screen4.jpg": "Selecting comic pages to share",
+    "screenshots/screen5.jpg": "Reading lists and cover art",
+    "screenshots/screen6.jpg": "Remote Library connection from another device",
+    "screenshots/02-two-page-reader.webp": "Two comic pages side by side on Mac",
+    "screenshots/01-library-grid.webp": "Mac library with a grid of book covers",
+    "screenshots/04-saved-pages.webp": "Browsing saved pages on Mac",
+    "screenshots/05-reading-list-progress.webp": "Books and progress in a reading list"
+  },
+  "screenshotSets": [
+    {
+      "platform": "iphone",
+      "images": [
         "screenshots/screen2.jpg",
         "screenshots/screen3.jpg",
         "screenshots/screen4.jpg",
         "screenshots/screen5.jpg",
         "screenshots/screen6.jpg"
-    ],
-    "features": [
-        {
-            "icon": "📚",
-            "title": "Multi-Format Support",
-            "description": "Open CBZ, CBR, PDF, and EPUB files effortlessly. Comics, manga, novels, and documents — all in one app."
-        },
-        {
-            "icon": "🔒",
-            "title": "Privacy & Discreet Reading",
-            "description": "Protect your library with PIN Lock or Face ID. Auto-hide the screen when switching apps for total privacy."
-        },
-        {
-            "icon": "🔖",
-            "title": "Instant Bookmarks",
-            "description": "Save memorable moments with easy bookmarking. Build a library of favorite pages and share them with friends."
-        },
-        {
-            "icon": "📂",
-            "title": "Smart Organization",
-            "description": "Sort by title, customize folders with emojis and colors to create a visually appealing personal library."
-        },
-        {
-            "icon": "⭐",
-            "title": "Favorites Library",
-            "description": "Keep your most-loved books, manga, and comics at your fingertips. Quick access whenever inspiration strikes."
-        },
-        {
-            "icon": "🎨",
-            "title": "Customizable Experience",
-            "description": "Personalize your reading with themes, folder colors, and flexible sorting options that match your style."
-        }
-    ],
-    "termsAndConditions": {
-        "lastUpdated": "March 21, 2026",
-        "sections": [
-            {
-                "title": "Acceptance of Terms",
-                "content": "By downloading or using Uncover: Ebook Reader, you agree to be bound by these Terms and Conditions. If you do not agree, please do not use the app."
-            },
-            {
-                "title": "Use License",
-                "content": "We grant you a limited, non-exclusive, non-transferable license to use Uncover: Ebook Reader for personal, non-commercial purposes subject to these terms."
-            },
-            {
-                "title": "Disclaimer",
-                "content": "The app is provided \"as is\" without warranty of any kind. We do not guarantee that the app will be error-free or uninterrupted."
-            },
-            {
-                "title": "Contact",
-                "content": "If you have questions about these terms, please reach out to the developer."
-            }
-        ]
+      ]
     },
-    "privacyPolicy": {
-        "lastUpdated": "March 21, 2026",
-        "sections": [
-            {
-                "title": "Overview",
-                "content": "Your privacy is important to us. This policy explains what information Uncover: Ebook Reader collects, how it is used, and your rights."
-            },
-            {
-                "title": "Data Collection",
-                "content": "Please refer to our full privacy policy for details on data collection and usage."
-            },
-            {
-                "title": "Contact Us",
-                "content": "If you have questions about this privacy policy, please reach out to the developer."
-            }
-        ]
-    },
-    "supportUrl": "support.html"
+    {
+      "platform": "mac",
+      "images": [
+        "screenshots/02-two-page-reader.webp",
+        "screenshots/01-library-grid.webp",
+        "screenshots/04-saved-pages.webp",
+        "screenshots/05-reading-list-progress.webp"
+      ]
+    }
+  ]
 }

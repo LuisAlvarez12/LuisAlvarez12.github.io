@@ -1,96 +1,142 @@
 {
-    "name": "Photo Vault & Locker - Cabinit",
-    "subtitle": "Lock, hide, and secure your photos, files, and videos with PIN and emoji protection.",
-    "description": "Cabinit is the private vault that does it all — hide photos and videos, lock files and documents, and browse the web with a built-in private browser. What other apps split into three downloads, Cabinit seals behind one passcode.\n\n■ HIDE PHOTOS & VIDEOS\nImport from your photo library, then remove the originals in one step. Blurred previews keep thumbnails unreadable until you open them, and a screenshot-proof slideshow plays full screen on a canvas screen captures can't record.\n\n■ LOCK ANY FILE\nPhotos, videos, audio, PDFs, documents, ZIP archives — all stored, organized, and viewable in-app. Folders with grid or list views, search, favorites, storage insights, and a built-in reader for PDFs and comics.\n\n■ BROWSE PRIVATELY\nA full multi-tab private browser with an ad blocker lives inside your vault. Download images and files straight into Cabinit — no history, no traces in Safari, nothing left behind.\n\n■ CATCH INTRUDERS\nEvery failed unlock attempt is logged with the date, time, and exactly what they typed. Intruder Photo silently snaps whoever enters the wrong passcode. Screenshot alerts and a recording shield protect the vault even while it's open.\n\n■ A VAULT THEY'LL NEVER FIND\nA decoy vault opens with its own passcode and shows harmless files, keeping your real vault invisible under pressure. Add a fake crash-screen cover, a shuffled keypad that defeats shoulder-surfers, and disguised app icons.\n\n■ CAPTURE PRIVATELY\nShoot photos and video with the secure camera — they never touch your camera roll. Scan paperwork into PDFs, record voice memos, and write rich-text notes with drawings, all saved only inside the vault.\n\n■ STAY IN CONTROL\n• Face ID / Touch ID + PIN with a secret emoji key\n• Multiple vaults, each with its own passcode\n• Folder Lock: an extra Face ID gate on sensitive folders\n• Self-destructing files on a timer, and optional self-destruct after failed logins\n• Panic gestures: flip your phone face-down and it locks instantly\n• Metadata scrubber strips GPS from photos before sharing\n• Duplicate cleaner, 30-day trash recovery, auto-lock timer\n• Encrypted, password-protected backup you can store anywhere\n\n■ YOUR FILES STAY YOURS\nEverything lives on your device. No cloud upload, no account to create, no tracking. The only copy of your vault is the one in your hand.\n\n■ CABINIT PLUS\nUnlock the decoy vault, intruder photo, folder lock, fake cover, panic gestures, encrypted backup, and unlimited storage with a Cabinit Plus subscription. Payment is charged to your Apple Account; subscriptions renew automatically unless cancelled at least 24 hours before the period ends. Manage or cancel anytime in Settings.\n\nTerms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/ · Privacy Policy: https://www.rezonating.app/privacy-policy\n\nYour photos. Your files. Your business. Download Cabinit and seal the vault.",
-    "icon": "icon.png",
-    "coverImage": "screenshots/cover.jpg",
-    "appStoreUrl": "https://apps.apple.com/us/app/photo-vault-locker-cabinit/id1631243885",
-    "accentColor": "#2563eb",
-    "tags": [
-        "Photo & Video",
-        "Utilities"
-    ],
-    "platforms": [
-        "iphone",
-        "ipad"
-    ],
-    "screenshots": [
-        "screenshots/screen1.jpg",
-        "screenshots/screen2.jpg",
-        "screenshots/screen3.jpg",
-        "screenshots/screen4.jpg",
-        "screenshots/screen5.jpg",
-        "screenshots/screen6.jpg"
-    ],
-    "features": [
-        {
-            "icon": "🔒",
-            "title": "Private Folders",
-            "description": "Create exclusive folders to securely store and organize your photos, files, videos, and web links. Your content stays truly private."
-        },
-        {
-            "icon": "🔑",
-            "title": "PIN + Emoji Protection",
-            "description": "Each folder is safeguarded by a 6-digit PIN code and an emoji of your choice, adding an extra layer of security."
-        },
-        {
-            "icon": "📤",
-            "title": "Direct Sharing",
-            "description": "Share photos, files, and videos to your private folders as easily as sending them to a friend — directly from any app."
-        },
-        {
-            "icon": "🌐",
-            "title": "Private Browser",
-            "description": "Browse the web privately within your secure folder. History, bookmarks, and more — all behind your password."
-        },
-        {
-            "icon": "🎨",
-            "title": "Customizable Themes",
-            "description": "Personalize your folders with themes, home screen pictures, and more. Make your private world reflect your style."
-        },
-        {
-            "icon": "📵",
-            "title": "Ad-Free & Cloudless",
-            "description": "No invasive ads, no external cloud services. Your content never leaves your device. Privacy comes first."
-        }
-    ],
-    "termsAndConditions": {
-        "lastUpdated": "March 21, 2026",
-        "sections": [
-            {
-                "title": "Acceptance of Terms",
-                "content": "By downloading or using Cabinit: Private Photo Vault, you agree to be bound by these Terms and Conditions. If you do not agree, please do not use the app."
-            },
-            {
-                "title": "Use License",
-                "content": "We grant you a limited, non-exclusive, non-transferable license to use Cabinit: Private Photo Vault for personal, non-commercial purposes subject to these terms."
-            },
-            {
-                "title": "Disclaimer",
-                "content": "The app is provided \"as is\" without warranty of any kind. We do not guarantee that the app will be error-free or uninterrupted."
-            },
-            {
-                "title": "Contact",
-                "content": "If you have questions about these terms, please reach out to the developer."
-            }
-        ]
+  "name": "Cabinit",
+  "subtitle": "Keep documents, photos and videos in private folders. Open your locker with a passcode or supported device authentication.",
+  "description": "Keep documents, photos and videos in private folders. Open your locker with a passcode or supported device authentication.",
+  "icon": "icon.png",
+  "coverImage": "screenshots/files.webp",
+  "appStoreUrl": "https://apps.apple.com/app/id1631243885",
+  "accentColor": "#2563eb",
+  "tags": [
+    "Photo & Video",
+    "Utilities"
+  ],
+  "platforms": [
+    "iphone",
+    "ipad",
+    "vision"
+  ],
+  "screenshots": [
+    "screenshots/files.webp",
+    "screenshots/folder.webp",
+    "screenshots/files-add.webp",
+    "screenshots/screen1.jpg",
+    "screenshots/screen3.jpg",
+    "screenshots/screen4.jpg",
+    "screenshots/screen5.jpg",
+    "screenshots/screen6.jpg"
+  ],
+  "features": [
+    {
+      "title": "Separate vaults",
+      "description": "Organize work documents and personal photos with different passcodes."
     },
-    "privacyPolicy": {
-        "lastUpdated": "March 21, 2026",
-        "sections": [
-            {
-                "title": "Overview",
-                "content": "Your privacy is important to us. This policy explains what information Cabinit: Private Photo Vault collects, how it is used, and your rights."
-            },
-            {
-                "title": "Data Collection",
-                "content": "Please refer to our full privacy policy for details on data collection and usage."
-            },
-            {
-                "title": "Contact Us",
-                "content": "If you have questions about this privacy policy, please reach out to the developer."
-            }
-        ]
+    {
+      "title": "Unlock on your device",
+      "description": "Use Face ID or Touch ID where supported, or Optic ID on Apple Vision Pro."
     },
-    "supportUrl": "support.html"
+    {
+      "title": "Share to Cabinit",
+      "description": "Import a file from another app using the share sheet. Check the original separately."
+    },
+    {
+      "title": "Private browsing",
+      "description": "Keep web activity in the locker. Websites and network providers can still receive requests."
+    },
+    {
+      "title": "Notes and scans",
+      "description": "Write a note or scan paper to PDF on your phone."
+    },
+    {
+      "title": "Extra controls with Plus",
+      "description": "Set up a decoy vault or add Folder Lock on iPhone and iPad."
+    }
+  ],
+  "termsAndConditions": {
+    "lastUpdated": "December 12, 2026",
+    "sections": [
+      {
+        "title": "Using the app",
+        "content": "Cabinit is provided by Rezonating Apps, LLC. The App Store terms and applicable app license govern your use. Apple’s standard license is available at https://www.apple.com/legal/internet-services/itunes/dev/stdeula/."
+      },
+      {
+        "title": "Your work",
+        "content": "Use material you have permission to access, copy and share. Check exports and permissions before sending anything to others. Keep a separate backup of important files."
+      },
+      {
+        "title": "Access and purchases",
+        "content": "Cabinit Plus adds Folder Lock, a decoy vault and Intruder Photo on iPhone and iPad. Features and unlock options vary by device. Apple shows the price, billing period and any trial before purchase. Manage auto-renewing subscriptions in your Apple Account. Removing the app does not cancel a subscription. Restore eligible purchases with the account used to buy them."
+      },
+      {
+        "title": "Support",
+        "content": "For help, email team@rezonating.app with the app name and device model."
+      }
+    ]
+  },
+  "privacyPolicy": {
+    "lastUpdated": "December 12, 2026",
+    "sections": [
+      {
+        "title": "About this policy",
+        "content": "Rezonating Apps, LLC provides Cabinit. This policy describes how the app and our support team handle information when you use these features. Availability depends on the device and version."
+      },
+      {
+        "title": "Your content",
+        "content": "Cabinit keeps the photos, videos, documents, notes, audio, links and folders you add in the app’s storage on your device. It uses titles, thumbnails, timestamps and preferences to organize, search, preview and play items. Shared imports can include link information and events from the share extension. Check for other copies in Photos, Files and backups."
+      },
+      {
+        "title": "Access and permissions",
+        "content": "Camera, microphone and photo access support scans, recordings, imports and saves. Enabling Intruder Photo can capture an image after a failed unlock. Only use that feature where appropriate and with any necessary permissions. Apple handles biometric authentication and returns a result. Your device’s biometric templates are unavailable to Cabinit."
+      },
+      {
+        "title": "Break-in reports",
+        "content": "If you enable alerts, the app can store a report of failed attempts on the device. A report can include the time, reason, guessed PIN, emoji or recovery key, and a photo if capture is enabled and authorized. Treat reports as sensitive. You can remove reports and their associated photos in the app."
+      },
+      {
+        "title": "Connected services and sharing",
+        "content": "When you browse or download, the websites and services you contact receive the requests, including your IP address and the information you submit. Browser data such as history and bookmarks can remain in the app. Clearing local data does not remove records from a site you visited."
+      },
+      {
+        "title": "Exports and backups",
+        "content": "If you share or export material, the apps, providers and people you choose receive it. System backups may include local data. Apple and any storage provider you select handle their services under their privacy terms."
+      },
+      {
+        "title": "Purchases",
+        "content": "Apple processes payments. RevenueCat processes an app user identifier, purchase history, entitlement status and technical information so we can offer purchases, verify access, restore purchases and review subscription or purchase activity. We do not receive your full card number. See https://www.revenuecat.com/privacy/ and https://www.apple.com/legal/privacy/ for details."
+      },
+      {
+        "title": "Diagnostics and support",
+        "content": "If you allow diagnostic sharing, Apple can provide technical reports such as crash details, system version and device model. We use these to investigate issues. Emailing support provides us with your address, message and attachments. Please leave out passwords, private files and payment details."
+      },
+      {
+        "title": "Retention and removal",
+        "content": "Review your files before deleting them. Empty the app’s trash to remove items there sooner. Timed deletion, lost access and device removal can make content unavailable to you. Keep independent copies of anything you need. Removing the app may remove local data. It does not remove separate backups or exports. We retain support correspondence as needed to handle the request and meet recordkeeping obligations. Providers may retain transaction records for purchase administration and legal obligations."
+      },
+      {
+        "title": "Your choices",
+        "content": "Change permissions through device settings. We cannot retrieve content stored exclusively on your device. For access, correction, deletion or withdrawal requests concerning information we control, email team@rezonating.app with the app name. We may need to verify your request. A parent or guardian can contact us about information a child sent to support."
+      },
+      {
+        "title": "Contact and changes",
+        "content": "We update this page when our practices change. Contact Rezonating Apps, LLC at team@rezonating.app for questions or help."
+      }
+    ]
+  },
+  "supportUrl": "support.html",
+  "seoTitle": "Private file locker and photo vault for iPhone | Cabinit",
+  "metaDescription": "Keep documents, photos and videos in private folders on iPhone and iPad. See how Cabinit uses a passcode or Face ID and what Cabinit Plus adds.",
+  "headline": "Lock private files and photos in one place",
+  "category": "Private file locker",
+  "access": "Cabinit Plus adds Folder Lock, a decoy vault and Intruder Photo on iPhone and iPad. Features and unlock options vary by device.",
+  "collection": "Privacy",
+  "captions": {
+    "screenshots/screen1.jpg": "Passcode entry for a private locker",
+    "screenshots/screen2.jpg": "Folders and links inside the locker",
+    "screenshots/screen3.jpg": "Alternate app icons",
+    "screenshots/screen4.jpg": "Browsing a website inside Cabinit",
+    "screenshots/screen5.jpg": "Media playback controls",
+    "screenshots/screen6.jpg": "Sharing a file to Cabinit from another app",
+    "screenshots/files.webp": "Documents, photos and folders in My Files",
+    "screenshots/folder.webp": "A locked folder with an unlock button in Cabinit Plus",
+    "screenshots/files-add.webp": "Import options for photos, files and notes"
+  }
 }

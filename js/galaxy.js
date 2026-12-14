@@ -17,7 +17,6 @@
     let height = galaxy.clientHeight;
     let slots = [];
     let apps = [];
-    let base = '';
     const popInDuration = 0.24;
     const popOutDuration = 0.18;
 
@@ -95,9 +94,9 @@
 
     function setApp(slot, app) {
         slot.app = app;
-        slot.link.href = base + 'app.html?id=' + encodeURIComponent(app._slug);
+        slot.link.href = app.href;
         slot.link.setAttribute('aria-label', 'Explore ' + app.name);
-        slot.image.src = base + 'apps/' + app._slug + '/' + (app.icon || 'icon.png');
+        slot.image.src = app.icon;
     }
 
     function placeApps() {
@@ -153,22 +152,21 @@
         frame = requestAnimationFrame(animate);
     }
 
-    window.initAppGalaxy = function (configs, basePath) {
+    window.initAppGalaxy = function (configs) {
         if (slots.length) return;
-        base = basePath;
         // Load the small icons before introducing them into an orbit.
         Promise.all(configs.map(app => new Promise(resolve => {
             const image = new Image();
             image.onload = () => resolve(app);
             image.onerror = () => resolve(null);
-            image.src = base + 'apps/' + app._slug + '/' + (app.icon || 'icon.png');
+            image.src = app.icon;
         }))).then(function (loaded) {
             apps = loaded.filter(Boolean);
             for (let i = apps.length - 1; i > 0; i--) {
                 const j = Math.floor(Math.random() * (i + 1));
                 [apps[i], apps[j]] = [apps[j], apps[i]];
             }
-            slots = apps.slice(0, 1).map(function (app) {
+            slots = apps.slice(0, 4).map(function (app, index) {
                 const link = document.createElement('a');
                 link.className = 'galaxy-app';
                 const image = document.createElement('img');
@@ -176,7 +174,7 @@
                 image.width = 34;
                 image.height = 34;
                 link.appendChild(image);
-                const slot = { link, image, angle: Math.random() * Math.PI * 2,
+                const slot = { link, image, angle: index * Math.PI / 2 + 0.4,
                     radius: 0.25 + Math.random() * 0.14, speed: 0.04,
                     born: elapsed, lifetime: 3 + Math.random() };
                 setApp(slot, app);

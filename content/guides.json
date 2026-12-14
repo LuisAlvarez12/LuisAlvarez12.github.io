@@ -1,0 +1,159 @@
+[
+  {
+    "app": "lathe",
+    "slug": "play-local-music",
+    "image": 1,
+    "title": "Play local music on a virtual turntable",
+    "summary": "Start with one album in Files and turn it into a record on your iPhone or iPad. Your own audio files work without an Apple Music subscription.",
+    "steps": [
+      [
+        "Choose a small album",
+        "Put a few supported tracks in a folder you can open in Files. If the files live in a cloud folder, download them first for offline listening."
+      ],
+      [
+        "Connect the folder",
+        "Open Lathe’s settings and select Choose a music folder. Pick the album folder and allow access. In the library, look under Music Folders for your tracks."
+      ],
+      [
+        "Play the record",
+        "Open the album and lower the needle. Adjust the crackle to taste. Lock the screen to try playback controls without leaving the music running on screen."
+      ],
+      [
+        "Try another source",
+        "Switch to your device’s Music library or connect Apple Music with a subscription. You can play either source without buying Lathe Pro. Pro adds extra listening rooms and decks, plus saved custom designs."
+      ]
+    ],
+    "help": "Missing an album? Open a track in Files and check whether the folder moved or still needs downloading. Select the folder again if its location changed."
+  },
+  {
+    "app": "uncover",
+    "slug": "open-cbz-on-mac",
+    "image": 0,
+    "title": "Open a CBZ or CBR comic on Mac",
+    "summary": "Bring a comic you own into Uncover, check its reading direction and line up the artwork across a two-page spread.",
+    "steps": [
+      [
+        "Find the archive",
+        "In Finder, locate a downloaded .cbz or .cbr file. Leave it as an archive. Keep a separate copy of the original while you organize your library."
+      ],
+      [
+        "Add it to your library",
+        "Use Uncover’s file picker to select the comic, then open the cover in the library. Use the first five pages to check the layout for free. Reading beyond the preview requires Pro."
+      ],
+      [
+        "Check the page order",
+        "Open the reader controls. Choose right-to-left for manga laid out in that direction. Start with one page and switch to a two-page view to check a spread."
+      ],
+      [
+        "Read on another device",
+        "For Remote Library, keep Uncover running on the host Mac while it is awake. Connect from your iPhone or iPad on the same local network. Pin a remote book before going offline."
+      ]
+    ],
+    "help": "If a spread looks wrong, switch back to a single page and check the cover and reading direction. If a book will not open, confirm that the whole file downloaded and the extension reflects its actual format.",
+    "file": "screenshots/02-two-page-reader.webp"
+  },
+  {
+    "app": "uncover",
+    "slug": "read-epub-offline",
+    "image": 1,
+    "title": "Read an EPUB offline on iPhone or iPad",
+    "summary": "Check a chapter before a trip and keep a book available when your Mac or cloud storage is out of reach.",
+    "steps": [
+      [
+        "Start with a book you own",
+        "Choose a compatible EPUB file in Files. Download the complete book if your provider shows a cloud icon."
+      ],
+      [
+        "Open a chapter",
+        "Add the file to Uncover and open its cover. Read in the scrolling chapter view. The free preview covers the first five pages. Pro unlocks longer reading."
+      ],
+      [
+        "Prepare a remote book",
+        "If the book is in a Remote Library on your Mac, pin it while both devices can reach each other. A remote cover alone does not mean a copy is stored on your phone."
+      ],
+      [
+        "Check before departure",
+        "Disconnect from the network briefly and reopen your book. Confirm the chapter loads, then return to your usual network settings."
+      ]
+    ],
+    "help": "A purchase in another reading service may only be available in that service. Use an EPUB you can open as a file. Reconnect to the Mac if a pin has yet to finish."
+  },
+  {
+    "app": "cabinit",
+    "slug": "organize-private-files",
+    "image": 2,
+    "title": "Keep documents and photos in a private locker",
+    "summary": "Try the full import and unlock process on iPhone with a sample document before moving anything sensitive.",
+    "steps": [
+      [
+        "Make a test file",
+        "Create a blank document named Sample Receipt and save it to Files. Use a sample photo with no personal information."
+      ],
+      [
+        "Choose a vault",
+        "Set up Cabinit with a passcode you can remember. Open the intended vault. For a second layer on a folder, check Folder Lock in Cabinit Plus."
+      ],
+      [
+        "Send the document",
+        "In Files, open Share and choose Cabinit. Select the destination when prompted. Repeat with the sample photo, then confirm you can open both inside the vault."
+      ],
+      [
+        "Check both locations",
+        "Lock Cabinit, reopen it and verify access with your passcode or supported biometrics. Check Files and Photos separately. Importing a copy does not protect the original, backups or copies held by others."
+      ]
+    ],
+    "help": "If Cabinit is missing from Share, open the full list of apps and try one supported item at a time. Never send your PIN, emoji key or vault contents to support."
+  },
+  {
+    "app": "peely",
+    "slug": "create-profile-picture",
+    "image": 0,
+    "title": "Make a round profile picture from a pet photo",
+    "summary": "Turn one photo into a clean circular portrait. You can create up to seven stickers free and save a still profile picture.",
+    "steps": [
+      [
+        "Pick a clear outline",
+        "Choose a photo with space around both ears. Import it in Peely and let the photo cutout separate your pet from the background."
+      ],
+      [
+        "Tidy the edges",
+        "Zoom in around the whiskers. Erase stray pieces of background and restore any fur you want to keep. Save the sticker."
+      ],
+      [
+        "Frame the portrait",
+        "Choose Make profile picture for your sticker. Pick a color that contrasts with the fur, adjust the size and leave room around the ears. Select the circle shape."
+      ],
+      [
+        "Save and check",
+        "Save the portrait and check it at the small size used by the destination app. If it applies a circular mask itself, try the square version with the same background."
+      ]
+    ],
+    "help": "If saving to Photos fails, check the permission to add images. For a still portrait you can skip animation and GIF export, which require Pro."
+  },
+  {
+    "app": "nova",
+    "slug": "stream-from-nas",
+    "image": 8,
+    "title": "Stream video from a Mac or NAS on Apple Vision Pro",
+    "summary": "Browse an existing SMB shared folder on your home network and open a compatible video in Nova without copying the entire library.",
+    "steps": [
+      [
+        "Start with one clip",
+        "Choose a short video in a shared folder you have permission to use. Keep the Mac or NAS awake and connect Apple Vision Pro to the same local network."
+      ],
+      [
+        "Add the server",
+        "Open Nova’s network browser and add a server. Allow local network access. Select a nearby machine or enter its address if you already know it."
+      ],
+      [
+        "Test the connection",
+        "Sign in with the account authorized for that folder. Test the connection, choose a default share if you like and save the server."
+      ],
+      [
+        "Choose the view",
+        "Open the server, browse to your video and start playback. For a 180° or 360° clip, check the projection setting. Download the required models before generating subtitles."
+      ]
+    ],
+    "help": "If the folder opens but a video does not, check the codec and visionOS version. Free playback and subtitle processing cover the first three minutes per video. Marking a video Private in Nova leaves the original on the server unchanged."
+  }
+]

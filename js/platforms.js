@@ -50,13 +50,13 @@
     // Compact row of icons: home cards and sidebar.
     function icons(app, size) {
         var ids = list(app);
-        return '<span class="platform-icons" role="img" aria-label="' + 'Available on ' + names(app) + '" title="' + names(app) + '">' +
+        return '<span class="platform-icons" role="img" aria-label="' + (app.inDevelopment ? 'In development for ' : 'Available on ') + names(app) + '" title="' + names(app) + '">' +
             ids.map(function (id) { return icon(id, size); }).join('') + '</span>';
     }
 
     // Labelled pills: app detail hero.
     function badges(app) {
-        return '<ul class="platform-badges" aria-label="Available on">' + list(app).map(function (id) {
+        return '<ul class="platform-badges" aria-label="' + (app.inDevelopment ? 'In development for' : 'Available on') + '">' + list(app).map(function (id) {
             var p = PLATFORMS[id];
             return '<li class="platform-badge">' + icon(id, 16) + '<span>' + (p.short || p.label) + '</span></li>';
         }).join('') + '</ul>';

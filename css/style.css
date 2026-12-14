@@ -1783,3 +1783,9 @@ a {
 @media (prefers-reduced-motion: reduce) {
     .highlight { opacity: 1; transform: none; transition: none; }
 }
+
+/* Pre-release games have a light accent and no store call to action. */
+.in-development .app-platforms-label { color: var(--color-accent); }
+.in-development .stat dd { color: var(--color-accent); background: none; }
+.in-development .platform-tabs button[aria-selected="true"] { color: #20170a; }
+.in-development .app-subtitle { color: #d8d5ce; }

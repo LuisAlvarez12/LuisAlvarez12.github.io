@@ -183,7 +183,7 @@
         document.getElementById('docs-brand').href = docsUrl('', state.locale);
         document.getElementById('docs-menu-label').textContent = ui('menu');
         document.getElementById('docs-back-label').textContent = ui('backToApp');
-        document.getElementById('docs-back-link').href = basePath() + 'app.html?id=' + encodeURIComponent(state.slug);
+        document.getElementById('docs-back-link').href = '/apps/mica/';
         var input = document.getElementById('docs-search-input');
         input.placeholder = ui('searchPlaceholder');
         input.setAttribute('aria-label', ui('searchPlaceholder'));
@@ -682,7 +682,19 @@
 
     // ---- Init ----
     async function init() {
-        state.slug = param('id') || 'mica';
+        state.slug = 'mica';
+        if (!param('shots') && window.micaRoutes) {
+            const id = location.hash.slice(1);
+            const locale = id.startsWith('mcp-') ? 'en' : resolveLocale();
+            const route = Object.hasOwn(window.micaRoutes, id) ? window.micaRoutes[id] + '/' : '';
+            const target = new URL('/guides/mica/' + (locale === 'en' ? '' : locale + '/') + route, location.origin);
+            const query = new URLSearchParams(location.search);
+            query.delete('id');
+            query.delete('lang');
+            target.search = query;
+            location.replace(target);
+            return;
+        }
         var loading = document.getElementById('docs-loading');
         loading.textContent = '…';
         try {

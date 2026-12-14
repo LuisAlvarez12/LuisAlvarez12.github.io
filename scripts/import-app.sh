@@ -13,7 +13,7 @@
 #   1. Extracts the App Store ID from the URL
 #   2. Fetches app metadata from the iTunes Lookup API
 #   3. Downloads the app icon and all iPhone screenshots
-#   4. Generates a config.json with all details pre-filled
+#   4. Stages artwork and metadata for editorial review
 #   5. Registers the app in js/apps-registry.js
 #
 # Requirements: curl, python3 (for JSON parsing — available on macOS by default)
@@ -47,8 +47,9 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 PROJECT_ROOT="$(dirname "$SCRIPT_DIR")"
 
 # Extract App Store ID from URL
-APP_ID=$(echo "$APP_URL" | grep -oE 'id[0-9]+' | sed 's/id//')
-if [ -z "$APP_ID" ]; then
+if [[ "$APP_URL" =~ ^https://apps\.apple\.com/([^?#]*/)?id([0-9]+)([/?#]|$) ]]; then
+    APP_ID="${BASH_REMATCH[2]}"
+else
     fail "Could not extract App Store ID from URL: $APP_URL"
 fi
 
@@ -91,7 +92,7 @@ import sys, json
 data = json.load(sys.stdin)['results'][0]
 print('\n'.join(data.get('genres', [])))
 ")
-STORE_URL=$(extract trackViewUrl "$APP_URL")
+
 PRICE=$(extract formattedPrice "Free")
 RATING=$(extract averageUserRating "0")
 
@@ -124,11 +125,20 @@ print(slug)
 ")
 fi
 
+[[ "$SLUG" =~ ^[a-z0-9][a-z0-9-]*$ ]] || fail "Use a lowercase slug containing only letters, digits and hyphens."
 APP_DIR="$PROJECT_ROOT/apps/$SLUG"
-SCREENSHOTS_DIR="$APP_DIR/screenshots"
 
 if [ -d "$APP_DIR" ]; then
-    warn "Folder apps/$SLUG/ already exists. Files will be overwritten."
+    warn "Refresh the store artwork candidates for apps/$SLUG/?"
+    if [ -f "$APP_DIR/config.json" ]; then
+        python3 - "$APP_DIR/config.json" "$APP_ID" <<'PYID'
+import json, sys, re
+cfg = json.load(open(sys.argv[1]))
+m = re.search(r'id([0-9]+)', cfg.get('appStoreUrl', ''))
+if (m and m.group(1) != sys.argv[2]) or (cfg.get('candidateAppleID') and cfg['candidateAppleID'] != sys.argv[2]):
+    sys.exit('Refusing a different Apple ID for this app folder.')
+PYID
+    fi
     read -p "Continue? (y/N) " -n 1 -r
     echo
     if [[ ! $REPLY =~ ^[Yy]$ ]]; then
@@ -136,6 +146,11 @@ if [ -d "$APP_DIR" ]; then
     fi
 fi
 
+# Keep candidate files separate from approved artwork, including during later refreshes.
+mkdir -p "$APP_DIR"
+IMPORT_DIR=$(mktemp -d "$APP_DIR/store-XXXXXXXX")
+IMPORT_NAME=$(basename "$IMPORT_DIR")
+SCREENSHOTS_DIR="$IMPORT_DIR/screenshots"
 mkdir -p "$SCREENSHOTS_DIR"
 ok "Created apps/$SLUG/"
 
@@ -144,7 +159,7 @@ if [ -n "$ICON_URL" ]; then
     info "Downloading app icon..."
     # Get high-res icon (replace 512x512bb with 1024x1024bb for max quality)
     HIRES_ICON_URL=$(echo "$ICON_URL" | sed 's|/[0-9]*x[0-9]*bb\.|/512x512bb.|')
-    curl --fail --silent --show-error --location "$HIRES_ICON_URL" -o "$APP_DIR/icon.png"
+    curl --fail --silent --show-error --location "$HIRES_ICON_URL" -o "$IMPORT_DIR/icon.png"
     ok "Icon downloaded"
 else
     warn "No icon URL found"
@@ -159,16 +174,16 @@ if [ -n "$SCREENSHOTS" ]; then
         [ -z "$URL" ] && continue
         # Keep the original storefront screenshot dimensions.
         HIRES_URL="$URL"
-        FILENAME="screen${INDEX}.jpg"
+        FILENAME="store-${APP_ID}-${INDEX}.jpg"
         curl --fail --silent --show-error --location "$HIRES_URL" -o "$SCREENSHOTS_DIR/$FILENAME"
-        SCREENSHOT_FILES+=("screenshots/$FILENAME")
+        SCREENSHOT_FILES+=("$IMPORT_NAME/screenshots/$FILENAME")
         echo "   Downloaded screenshot $INDEX"
         INDEX=$((INDEX + 1))
     done <<< "$SCREENSHOTS"
 
     # Use first screenshot as cover
-    if [ -f "$SCREENSHOTS_DIR/screen1.jpg" ]; then
-        cp "$SCREENSHOTS_DIR/screen1.jpg" "$SCREENSHOTS_DIR/cover.jpg"
+    if [ -f "$SCREENSHOTS_DIR/store-$APP_ID-1.jpg" ]; then
+        cp "$SCREENSHOTS_DIR/store-$APP_ID-1.jpg" "$SCREENSHOTS_DIR/store-cover.jpg"
         ok "Screenshots downloaded (${#SCREENSHOT_FILES[@]} total)"
     fi
 else
@@ -239,83 +254,35 @@ print(json.dumps(files))
 # ─── Generate config.json ───
 info "Generating config.json..."
 
-python3 -c "
-import json, sys
-
-config = {
-    'name': '''$APP_NAME''',
-    'subtitle': $(echo "$SUBTITLE" | python3 -c "import sys,json; print(json.dumps(sys.stdin.read().strip()))") if '''$SUBTITLE''' else $(echo "$DESCRIPTION" | python3 -c "
-import sys, json
-desc = sys.stdin.read().strip()
-# Use first meaningful sentence as subtitle
-lines = desc.split('\n')
-for line in lines:
-    line = line.strip()
-    if 20 < len(line) < 120 and not line.startswith('http'):
-        print(json.dumps(line))
-        sys.exit()
-print(json.dumps(''))
-"),
-    'description': $(echo "$DESCRIPTION" | python3 -c "import sys,json; print(json.dumps(sys.stdin.read().strip()))"),
-    'icon': 'icon.png',
-    'coverImage': 'screenshots/cover.jpg',
-    'appStoreUrl': '''$STORE_URL'''.replace('?uo=4', ''),
-    'accentColor': '#6366f1',
-    'tags': $TAGS_JSON,
-    'screenshots': $SCREENSHOTS_JSON,
-    'features': $FEATURES_JSON,
-    'termsAndConditions': {
-        'lastUpdated': '$(date "+%B %d, %Y")',
-        'sections': [
-            {
-                'title': 'Acceptance of Terms',
-                'content': 'By downloading or using $APP_NAME, you agree to be bound by these Terms and Conditions. If you do not agree, please do not use the app.'
-            },
-            {
-                'title': 'Use License',
-                'content': 'We grant you a limited, non-exclusive, non-transferable license to use $APP_NAME for personal, non-commercial purposes subject to these terms.'
-            },
-            {
-                'title': 'Disclaimer',
-                'content': 'The app is provided \"as is\" without warranty of any kind. We do not guarantee that the app will be error-free or uninterrupted.'
-            },
-            {
-                'title': 'Contact',
-                'content': 'If you have questions about these terms, please reach out to the developer.'
-            }
-        ]
-    },
-    'privacyPolicy': {
-        'lastUpdated': '$(date "+%B %d, %Y")',
-        'sections': [
-            {
-                'title': 'Overview',
-                'content': 'Your privacy is important to us. This policy explains what information $APP_NAME collects, how it is used, and your rights.'
-            },
-            {
-                'title': 'Data Collection',
-                'content': 'Please refer to our full privacy policy for details on data collection and usage.'
-            },
-            {
-                'title': 'Contact Us',
-                'content': 'If you have questions about this privacy policy, please reach out to the developer.'
-            }
-        ]
-    }
-}
-
-# Keep curated copy, legal text, and support links when refreshing an existing app.
+python3 - "$APP_DIR/config.json" "$APP_ID" "$APP_NAME" "$SUBTITLE" "$DESCRIPTION" \
+    "$TAGS_JSON" "$SCREENSHOTS_JSON" "$FEATURES_JSON" "$IMPORT_NAME" <<'PYCONFIG'
+import json
+import sys
 from pathlib import Path
-config_path = Path('$APP_DIR/config.json')
-if config_path.exists():
-    existing = json.loads(config_path.read_text())
-    for key, value in existing.items():
-        if key not in ('name', 'description', 'icon', 'coverImage', 'appStoreUrl', 'tags', 'screenshots'):
-            config[key] = value
 
-with config_path.open('w') as f:
-    json.dump(config, f, indent=4, ensure_ascii=False)
-"
+path, apple_id, name, subtitle, description, tags, screenshots, features, folder = sys.argv[1:]
+config_path = Path(path)
+candidate = {
+    'name': name,
+    'subtitle': subtitle or next((line.strip() for line in description.splitlines()
+                                  if 20 < len(line.strip()) < 120 and not line.startswith('http')), ''),
+    'description': description,
+    'icon': folder + '/icon.png',
+    'coverImage': folder + '/screenshots/store-cover.jpg',
+    'candidateAppleID': apple_id,
+    'tags': json.loads(tags),
+    'screenshots': json.loads(screenshots),
+    'features': json.loads(features),
+}
+if config_path.exists():
+    config = json.loads(config_path.read_text())
+    config['storeReview'] = candidate
+else:
+    config = dict(candidate, appStoreUrl='', accentColor='#6366f1',
+                  termsAndConditions={'sections': []}, privacyPolicy={'sections': []},
+                  supportUrl='support.html', inDevelopment=True)
+config_path.write_text(json.dumps(config, indent=2, ensure_ascii=False) + '\n')
+PYCONFIG
 
 ok "config.json generated"
 
@@ -365,7 +332,8 @@ echo ""
 echo "  Next steps:"
 echo "    1. Review apps/$SLUG/config.json"
 echo "    2. Edit the subtitle, features, terms, and privacy as needed"
-echo "    3. Push to GitHub to deploy"
+echo "    3. Verify device sets, captions, access, release status and SEO fields in README.md"
+echo "    4. Run npm run build and npm test at the site root before review"
 echo ""
-echo -e "  Preview locally: ${BLUE}http://localhost:8000/app.html?id=$SLUG${NC}"
+echo -e "  Preview locally: ${BLUE}http://127.0.0.1:8274/apps/$SLUG/${NC}"
 echo ""

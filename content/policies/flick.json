@@ -1,0 +1,61 @@
+{
+  "name": "Flick",
+  "privacyPolicy": {
+    "lastUpdated": "December 12, 2026",
+    "sections": [
+      {
+        "title": "About this policy",
+        "content": "Rezonating Apps, LLC provides Flick. This policy describes how the app and our support team handle information when you use these features. Availability depends on the device and version."
+      },
+      {
+        "title": "Your content",
+        "content": "Flick stores your storyboards, drawings, frame timing, shot details and references to media to preview and export your work."
+      },
+      {
+        "title": "Access and permissions",
+        "content": "Access to files, photos or the microphone lets you import selected media or record audio when you choose to do so."
+      },
+      {
+        "title": "Connected services and sharing",
+        "content": "Editable projects may contain referenced media. Video, image and shot-list exports can reveal project details to recipients. Check the contents before sharing."
+      },
+      {
+        "title": "Exports and backups",
+        "content": "If you share or export material, the apps, providers and people you choose receive it. System backups may include local data. Apple and any storage provider you select handle their services under their privacy terms."
+      },
+      {
+        "title": "Diagnostics and support",
+        "content": "If you allow diagnostic sharing, Apple can provide technical reports such as crash details, system version and device model. We use these to investigate issues. Emailing support provides us with your address, message and attachments. Please leave out passwords, private files and payment details."
+      },
+      {
+        "title": "Retention and removal",
+        "content": "Remove projects and recordings you no longer need and delete separate exports from their destinations. Keep backup copies of originals before removing them. Removing the app may remove local data. It does not remove separate backups or exports. We retain support correspondence as needed to handle the request and meet recordkeeping obligations. Providers may retain transaction records for purchase administration and legal obligations."
+      },
+      {
+        "title": "Your choices",
+        "content": "Change permissions through device settings. We cannot retrieve content stored exclusively on your device. For access, correction, deletion or withdrawal requests concerning information we control, email team@rezonating.app with the app name. We may need to verify your request. A parent or guardian can contact us about information a child sent to support."
+      },
+      {
+        "title": "Contact and changes",
+        "content": "We update this page when our practices change. Contact Rezonating Apps, LLC at team@rezonating.app for questions or help."
+      }
+    ]
+  },
+  "termsAndConditions": {
+    "lastUpdated": "December 12, 2026",
+    "sections": [
+      {
+        "title": "Using the app",
+        "content": "Flick is provided by Rezonating Apps, LLC. The App Store terms and applicable app license govern your use. Apple’s standard license is available at https://www.apple.com/legal/internet-services/itunes/dev/stdeula/."
+      },
+      {
+        "title": "Your work",
+        "content": "Use material you have permission to access, copy and share. Check exports and permissions before sending anything to others. Keep a separate backup of important files."
+      },
+      {
+        "title": "Support",
+        "content": "For help, email team@rezonating.app with the app name and device model."
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "rezonating-portfolio",
+  "private": true,
+  "engines": {"node": ">=22.13"},
+  "scripts": {
+    "build": "node scripts/build.cjs",
+    "test": "node scripts/check-site.cjs",
+    "test:browser": "node scripts/browser-check.cjs"
+  },
+  "devDependencies": {
+    "sharp": "0.35.6",
+    "playwright": "1.62.1"
+  }
+}

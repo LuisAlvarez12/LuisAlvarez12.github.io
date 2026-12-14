@@ -79,7 +79,7 @@
         validConfigs.forEach(function (app) {
             var iconPath = basePath + 'apps/' + app._slug + '/' + (app.icon || 'icon.png');
             var isActive = app._slug === currentSlug;
-            var href = basePath + 'app.html?id=' + encodeURIComponent(app._slug);
+            var href = '/apps/' + encodeURIComponent(app._slug) + '/';
 
             html += '<a class="sidebar-app' + (isActive ? ' is-active' : '') + '" href="' + href + '">' +
                 '<img class="sidebar-app-icon" src="' + escapeHtml(iconPath) + '" alt="" loading="lazy">' +

@@ -1,188 +1,30 @@
-# Adding a New App
+# Maintaining the portfolio catalog
 
-This guide walks you through adding a new iOS app to the portfolio site.
+Use the [site review workflow](../README.md) after every change. Edit the app config and original assets. Rebuilding replaces generated `index.html` files.
 
-## Quick Start (3 steps)
+## Import or refresh
 
-```bash
-# 1. Copy the example
-cp -r example-app my-new-app
+Use the [portfolio import skill](../.agents/skills/import-portfolio-app/SKILL.md) or run the importer at the site root with an Apple link and a stable folder name. The importer needs Bash, Python 3, curl and network access.
 
-# 2. Edit the config
-#    Open my-new-app/config.json and fill in your app's details
-
-# 3. Register it (from repo root)
-#    Open js/apps-registry.js and add "my-new-app" to the APPS array
+```sh
+./scripts/import-app.sh "https://apps.apple.com/us/app/id1631243885" cabinit
 ```
 
-That's it! Push to GitHub and your app will appear on the site.
+Storefront artwork is staged in a fresh `store-*` folder for review. Existing configs preserve the approved fields and receive a `storeReview` object. Choose the assets and text to keep, check the captions, then remove staging references and unused candidate files before publication. New imports are registered as previews and need editorial and policy fields before the build can pass. A manual addition also needs its folder name in `js/apps-registry.js`.
 
----
+## Required review
 
-## Folder Structure
+Use [Lathe](lathe/config.json) for a released example and [Span](timedots/config.json) for a preview.
 
-Each app lives in its own folder under `apps/`:
+- Set `name`, `headline`, `subtitle`, `description`, `seoTitle` and `metaDescription`. Give the page a specific task and an accurate device or format. Keep the search title unique. Explain plan limits in `access` and list supported tasks in `features` as title and description pairs.
+- Set `collection` for filtering, `category` for the short visible label and `platforms` using `iphone`, `ipad`, `mac` or `vision`. Check the released builds for every supported platform.
+- Supply relative paths for `icon`, `coverImage` and `screenshots`. Use legible original artwork with permission and synthetic examples. Check for personal details, unsupported claims and outdated plan labels. Supply descriptive `captions` keyed by image path. For multiple galleries, add `screenshotSets` with a `platform` and an `images` array per set. Keep the default screenshots in the first gallery.
+- Review `privacyPolicy` and `termsAndConditions`. Both need a `lastUpdated` value and `sections` containing a title and content or items. Review permissions, data flows, third parties, billing and deletion against the current build.
+- For a preview set `inDevelopment` to true and leave `appStoreUrl` empty. For a release verify public availability and the numeric ID, set `inDevelopment` to false and use the exact `https://apps.apple.com/app/id…` URL without tracking parameters. Keep the stable folder name even if the app is renamed.
+- Review the homepage ordering, related links, help and any new guides. Check the rendered result with and without JavaScript. Validate the support anchor, policy paths and direct store destination.
 
-```
-apps/
-└── my-new-app/
-    ├── config.json              # Required — all app data lives here
-    ├── icon.png                 # App icon (512x512 recommended)
-    └── screenshots/
-        ├── cover.png            # Cover image for home page card (1200x750)
-        ├── screen1.png          # Screenshot 1
-        ├── screen2.png          # Screenshot 2
-        └── screen3.png          # Screenshot 3
-```
+### Games
 
-## config.json — Full Schema
+Set `"kind": "game"` on a game. An omitted kind means app. The homepage lists the two kinds under separate Apps and Games tabs, with `/#games` linking directly to Games. Release status still comes from `inDevelopment`. In-development games have no store links or sitemap entries. With scripts off, both lists are readable on the same page.
 
-```jsonc
-{
-    // ===== REQUIRED =====
-    "name": "My App",                          // App display name
-    "subtitle": "Short tagline for the app",   // Shown on home card + detail page
-
-    // ===== RECOMMENDED =====
-    "description": "Longer description...",     // Use \n\n for paragraph breaks
-    "icon": "icon.png",                        // Path relative to this app folder
-    "coverImage": "screenshots/cover.png",     // Used as the card image on the home page
-    "appStoreUrl": "https://apps.apple.com/app/id123456789",
-    "accentColor": "#6366f1",                  // Hex color, applied to the detail page
-
-    // ===== OPTIONAL =====
-    "supportUrl": "mailto:support@you.com",    // Support link in footer
-    "websiteUrl": "https://myapp.com",         // Website link in footer
-    "tags": ["Category1", "Category2"],        // Up to 3 shown on home card
-
-    // ===== SCREENSHOTS =====
-    // Paths relative to this app folder. Displayed in a horizontal carousel.
-    "screenshots": [
-        "screenshots/screen1.png",
-        "screenshots/screen2.png",
-        "screenshots/screen3.png"
-    ],
-
-    // ===== FEATURES =====
-    // Displayed as a grid of feature cards on the app detail page.
-    "features": [
-        {
-            "icon": "🎨",                      // Emoji or single character
-            "title": "Feature Name",
-            "description": "Short description of the feature."
-        }
-    ],
-
-    // ===== TERMS & CONDITIONS =====
-    "termsAndConditions": {
-        "lastUpdated": "March 1, 2026",
-        "sections": [
-            {
-                "title": "Section Title",
-                "content": "Paragraph text for this section.",
-                "items": [                     // Optional bullet list
-                    "Bullet point 1",
-                    "Bullet point 2"
-                ]
-            }
-        ]
-    },
-
-    // ===== PRIVACY POLICY =====
-    "privacyPolicy": {
-        "lastUpdated": "March 1, 2026",
-        "sections": [
-            {
-                "title": "Section Title",
-                "content": "Paragraph text for this section.",
-                "items": [
-                    "Bullet point 1",
-                    "Bullet point 2"
-                ]
-            }
-        ]
-    }
-}
-```
-
-## Screenshot Guidelines
-
-### Recommended Sizes
-
-| Type | Dimensions | Format | Notes |
-|------|-----------|--------|-------|
-| App Icon | 512 x 512 | PNG | Square, rounded corners are applied by CSS |
-| Cover Image | 1200 x 750 | PNG | Landscape, shown on home page card |
-| Screenshots | 390 x 844 | PNG | iPhone 14 Pro size. Be consistent! |
-
-### Tips for Great Screenshots
-
-1. **Capture from Simulator** — Use Xcode Simulator's `Cmd+S` to save screenshots at exact device resolution.
-
-2. **Be consistent** — Use the same device size for all screenshots of one app.
-
-3. **Show key screens** — Pick 3-6 screenshots that highlight your app's best features.
-
-4. **Consider dark mode** — The portfolio site uses a dark theme, so dark-mode screenshots blend in nicely.
-
-5. **Optimize file sizes** — Large PNGs slow down the site. Use [TinyPNG](https://tinypng.com) or `ImageOptim` to compress without quality loss.
-
-6. **Supported formats** — PNG, JPG, SVG, and WebP all work.
-
-### Using Real Device Screenshots
-
-```bash
-# From Xcode Simulator
-# 1. Run your app in the simulator
-# 2. Press Cmd+S to save a screenshot to Desktop
-# 3. Move it into your app's screenshots/ folder:
-mv ~/Desktop/Simulator\ Screenshot*.png apps/my-app/screenshots/screen1.png
-```
-
-## Accent Colors
-
-Each app can have its own accent color that styles its detail page. Some good options:
-
-| Color | Hex | Good for |
-|-------|-----|----------|
-| Indigo | `#6366f1` | Default, professional |
-| Purple | `#a855f7` | Creative, playful |
-| Pink | `#ec4899` | Social, lifestyle |
-| Blue | `#3b82f6` | Productivity, business |
-| Green | `#22c55e` | Health, finance |
-| Orange | `#f97316` | Food, entertainment |
-| Red | `#ef4444` | Urgency, news |
-| Teal | `#14b8a6` | Wellness, nature |
-
-## Registering Your App
-
-After creating your app folder and config, open `js/apps-registry.js` in the repo root:
-
-```javascript
-const APPS = [
-    "my-first-app",
-    "my-second-app",
-    "my-new-app"        // Add your app slug here
-];
-```
-
-- The **slug** must exactly match your folder name under `apps/`
-- The **order** in this array controls display order on the home page
-- To remove an app from the site, just remove it from this array (you can keep the folder)
-
-## Troubleshooting
-
-**App not showing up?**
-- Check that the folder name matches what's in `apps-registry.js`
-- Open browser DevTools console for fetch errors
-- Verify `config.json` is valid JSON (use [jsonlint.com](https://jsonlint.com))
-
-**Images not loading?**
-- Check that file paths in `config.json` are relative to the app folder
-- Verify the files actually exist at those paths
-- File names are case-sensitive!
-
-**Locally works but not on GitHub Pages?**
-- Make sure all file paths use forward slashes (`/`), not backslashes
-- GitHub Pages is case-sensitive — `Icon.png` ≠ `icon.png`
-- Push all image files (git may skip large files by default)
+For games, each paragraph in `description` appears under How to play. List landscape filenames in `wideScreens` for a wider gallery frame. Optional `supportTopics` entries with a title and content appear on the shared support page. The in-game links for Hordes of Chaos should stay disabled until its HTTPS pages are live and checked.

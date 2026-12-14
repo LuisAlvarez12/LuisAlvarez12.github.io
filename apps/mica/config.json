@@ -1,23 +1,137 @@
 {
-    "name": "Art Reference Board: Mica",
-    "subtitle": "Collect references, study them, and design on one infinite canvas — on iPhone, iPad, Mac and Apple Vision Pro.",
-    "description": "Your references should stay as close as your next brushstroke.\n\nMica is an art reference board built for illustrators, painters, animators, concept artists, character designers, tattoo artists, art students, and anyone who thinks visually. Gather images, photos, GIFs, WebP animations, video, and PDFs on a Metal-powered infinite canvas. Then study color, value, shape, pose, and motion without breaking your creative flow.\n\nBUILD THE BOARD YOUR ART NEEDS\n• Import from Photos, Files, folders, camera, document scanner, or clipboard\n• Drag and drop on iPad and Mac\n• Save references from other apps with the system share sheet\n• Send new ideas to Capture Inbox and organize them later\n• Reuse original images from your asset library across multiple boards\n\nSTUDY—DON’T JUST COLLECT\n• Generate six- or twelve-color palettes from the dominant colors in your references\n• Combine grayscale with two-, three-, four-, or six-level posterization for value studies\n• Crop, flip, rotate, resize, and adjust opacity\n• Play GIF and WebP animation, inspect timelines, and step frame by frame\n• Step precisely through video and save useful frames to your canvas\n• Run timed reference studies with interval and shuffle controls\n• Annotate, highlight, measure, and sketch with Apple Pencil\n\nKEEP REFERENCES BESIDE YOUR WORK\n• Work beside your drawing or painting app on iPad\n• Float a reference with Picture in Picture on iPhone and iPad\n• Keep an always-on-top reference window on Mac\n• Enter focus or presentation mode when you want the interface to disappear\n\nORGANIZE SERIOUS CREATIVE PROJECTS\n• Build boards with pages and layers\n• Arrange references in rows, columns, or a masonry-style grid\n• Group, lock, hide, duplicate, snap, and reorder canvas items\n• Add folders, tags, notes, sticky notes, styled text, and saved canvas regions\n• Search reusable assets by name or tag, filter by dominant color, and find boards with Spotlight\n• Keep favorites, recent work, reusable assets, and captured ideas within reach\n\nPRIVATE, PORTABLE, AND YOURS\n• Work offline by default\n• Protect private boards and folders with a passcode or supported biometrics\n• Restore an earlier local board version without overwriting your current work\n• Export pages as PNG or PDF, share selected references, or export original files\n• Move a complete project with Mica’s portable .refboard archive\n\nCollect what inspires you. Study what matters. Keep creating.",
-    "icon": "icon.png",
-    "coverImage": "screenshots/iphone/1.jpg",
-    "appStoreUrl": "https://apps.apple.com/us/app/art-reference-board-mica/id6800322337",
-    "accentColor": "#2563eb",
-    "docs": true,
-    "tags": [
-        "Graphics & Design",
-        "Productivity"
-    ],
-    "platforms": [
-        "iphone",
-        "ipad",
-        "mac",
-        "vision"
-    ],
-    "screenshots": [
+  "name": "Mica",
+  "subtitle": "Collect images on an infinite canvas, study a color palette or turn a mockup into a clickable prototype.",
+  "description": "Collect images on an infinite canvas, study a color palette or turn a mockup into a clickable prototype.",
+  "icon": "icon.png",
+  "coverImage": "screenshots/iphone/1.jpg",
+  "appStoreUrl": "https://apps.apple.com/app/id6800322337",
+  "accentColor": "#2563eb",
+  "docs": true,
+  "tags": [
+    "Graphics & Design",
+    "Productivity"
+  ],
+  "platforms": [
+    "iphone",
+    "ipad",
+    "mac",
+    "vision"
+  ],
+  "screenshots": [
+    "screenshots/iphone/1.jpg",
+    "screenshots/iphone/2.jpg",
+    "screenshots/iphone/3.jpg",
+    "screenshots/iphone/4.jpg",
+    "screenshots/iphone/5.jpg",
+    "screenshots/iphone/6.jpg",
+    "screenshots/iphone/7.jpg",
+    "screenshots/iphone/8.jpg",
+    "screenshots/iphone/9.jpg",
+    "screenshots/iphone/10.jpg"
+  ],
+  "features": [
+    {
+      "icon": "🖼️",
+      "title": "Infinite Reference Boards",
+      "description": "Gather images, animations, video, and PDFs on an infinite canvas with pages and layers."
+    },
+    {
+      "icon": "🎨",
+      "title": "Color and Value Studies",
+      "description": "Extract color palettes, switch to grayscale, and use posterization to study values in your references."
+    },
+    {
+      "icon": "🎬",
+      "title": "Motion References",
+      "description": "Inspect animated GIFs and WebP files frame by frame, or step through video and save frames to a board."
+    },
+    {
+      "icon": "✏️",
+      "title": "Draw and Annotate",
+      "description": "Sketch, highlight, measure, and annotate references with Apple Pencil."
+    },
+    {
+      "icon": "🪟",
+      "title": "References Beside Your Work",
+      "description": "Use Picture in Picture on iPhone and iPad, work beside a drawing app on iPad, or keep a reference window on top on Mac."
+    },
+    {
+      "icon": "📁",
+      "title": "Organize and Export",
+      "description": "Sort assets with folders and tags, then export pages, original files, or a portable .refboard project archive."
+    }
+  ],
+  "termsAndConditions": {
+    "lastUpdated": "December 12, 2026",
+    "sections": [
+      {
+        "title": "Using the app",
+        "content": "Mica is provided by Rezonating Apps, LLC. The App Store terms and applicable app license govern your use. Apple’s standard license is available at https://www.apple.com/legal/internet-services/itunes/dev/stdeula/."
+      },
+      {
+        "title": "Your work",
+        "content": "Use material you have permission to access, copy and share. Check exports and permissions before sending anything to others. Keep a separate backup of important files."
+      },
+      {
+        "title": "Access and purchases",
+        "content": "Start with one board, one page and up to 12 items free. Advanced features, including palette generation, require Mica Pro. Apple shows the price, billing period and any trial before purchase. Manage auto-renewing subscriptions in your Apple Account. Removing the app does not cancel a subscription. Restore eligible purchases with the account used to buy them."
+      },
+      {
+        "title": "Support",
+        "content": "For help, email team@rezonating.app with the app name and device model."
+      }
+    ]
+  },
+  "privacyPolicy": {
+    "lastUpdated": "December 12, 2026",
+    "sections": [
+      {
+        "title": "About this policy",
+        "content": "Rezonating Apps, LLC provides Mica. This policy describes how the app and our support team handle information when you use these features. Availability depends on the device and version."
+      },
+      {
+        "title": "Your content",
+        "content": "Mica stores the images, links, documents, audio or video, drawings, notes, text and design elements you put on a board, plus previews, edits, tags and local recovery versions. The share extension and widgets can access shared app storage to receive content and show your work."
+      },
+      {
+        "title": "Access and permissions",
+        "content": "Camera and Photos access support capture, import and export. Apple handles device authentication. Mica receives the result, not your biometric template. When iCloud sync is active, boards and assets can transfer through your private CloudKit database. Device settings control iCloud access."
+      },
+      {
+        "title": "Connected services and sharing",
+        "content": "Web references contact the requested site, which can receive your IP address, the requested URL and headers. On Mac, enabling the local MCP server lets authorized clients access or modify permitted board content. A connected agent may send that content to its own provider. Review its permissions and terms before connecting. You can revoke access in Mica."
+      },
+      {
+        "title": "Exports and backups",
+        "content": "If you share or export material, the apps, providers and people you choose receive it. System backups may include local data. Apple and any storage provider you select handle their services under their privacy terms."
+      },
+      {
+        "title": "Purchases",
+        "content": "Apple processes payments. RevenueCat processes an app user identifier, purchase history, entitlement status and technical information so we can offer purchases, verify access, restore purchases and review subscription or purchase activity. We do not receive your full card number. See https://www.revenuecat.com/privacy/ and https://www.apple.com/legal/privacy/ for details."
+      },
+      {
+        "title": "Diagnostics and support",
+        "content": "If you allow diagnostic sharing, Apple can provide technical reports such as crash details, system version and device model. We use these to investigate issues. Emailing support provides us with your address, message and attachments. Please leave out passwords, private files and payment details."
+      },
+      {
+        "title": "Retention and removal",
+        "content": "Delete unwanted boards, assets and local versions in the app where available. Allow time for synced changes and review iCloud storage separately. Exported project files and copies held by agents or collaborators must be managed at those destinations. Removing the app may remove local data. It does not remove separate backups or exports. We retain support correspondence as needed to handle the request and meet recordkeeping obligations. Providers may retain transaction records for purchase administration and legal obligations."
+      },
+      {
+        "title": "Your choices",
+        "content": "Change permissions through device settings. We cannot retrieve content stored exclusively on your device. For access, correction, deletion or withdrawal requests concerning information we control, email team@rezonating.app with the app name. We may need to verify your request. A parent or guardian can contact us about information a child sent to support."
+      },
+      {
+        "title": "Contact and changes",
+        "content": "We update this page when our practices change. Contact Rezonating Apps, LLC at team@rezonating.app for questions or help."
+      }
+    ]
+  },
+  "supportUrl": "support.html",
+  "screenshotSets": [
+    {
+      "platform": "iphone",
+      "images": [
         "screenshots/iphone/1.jpg",
         "screenshots/iphone/2.jpg",
         "screenshots/iphone/3.jpg",
@@ -28,273 +142,233 @@
         "screenshots/iphone/8.jpg",
         "screenshots/iphone/9.jpg",
         "screenshots/iphone/10.jpg"
-    ],
-    "features": [
-        {
-            "icon": "🖼️",
-            "title": "Infinite Reference Boards",
-            "description": "Gather images, animations, video, and PDFs on an infinite canvas with pages and layers."
-        },
-        {
-            "icon": "🎨",
-            "title": "Color and Value Studies",
-            "description": "Extract color palettes, switch to grayscale, and use posterization to study values in your references."
-        },
-        {
-            "icon": "🎬",
-            "title": "Motion References",
-            "description": "Inspect animated GIFs and WebP files frame by frame, or step through video and save frames to a board."
-        },
-        {
-            "icon": "✏️",
-            "title": "Draw and Annotate",
-            "description": "Sketch, highlight, measure, and annotate references with Apple Pencil."
-        },
-        {
-            "icon": "🪟",
-            "title": "References Beside Your Work",
-            "description": "Use Picture in Picture on iPhone and iPad, work beside a drawing app on iPad, or keep a reference window on top on Mac."
-        },
-        {
-            "icon": "📁",
-            "title": "Organize and Export",
-            "description": "Sort assets with folders and tags, then export pages, original files, or a portable .refboard project archive."
-        }
-    ],
-    "termsAndConditions": {
-        "lastUpdated": "March 21, 2026",
-        "sections": [
-            {
-                "title": "Acceptance of Terms",
-                "content": "By downloading or using Art Reference Board: Mica, you agree to be bound by these Terms and Conditions. If you do not agree, please do not use the app."
-            },
-            {
-                "title": "Use License",
-                "content": "We grant you a limited, non-exclusive, non-transferable license to use Art Reference Board: Mica for personal, non-commercial purposes subject to these terms."
-            },
-            {
-                "title": "Disclaimer",
-                "content": "The app is provided \"as is\" without warranty of any kind. We do not guarantee that the app will be error-free or uninterrupted."
-            },
-            {
-                "title": "Contact",
-                "content": "If you have questions about these terms, please reach out to the developer."
-            }
-        ]
+      ]
     },
-    "privacyPolicy": {
-        "lastUpdated": "March 21, 2026",
-        "sections": [
-            {
-                "title": "Overview",
-                "content": "Your privacy is important to us. This policy explains what information Art Reference Board: Mica collects, how it is used, and your rights."
-            },
-            {
-                "title": "Data Collection",
-                "content": "Please refer to our full privacy policy for details on data collection and usage."
-            },
-            {
-                "title": "Contact Us",
-                "content": "If you have questions about this privacy policy, please reach out to the developer."
-            }
-        ]
+    {
+      "platform": "ipad",
+      "images": [
+        "screenshots/ipad/1.jpg",
+        "screenshots/ipad/2.jpg",
+        "screenshots/ipad/3.jpg",
+        "screenshots/ipad/4.jpg",
+        "screenshots/ipad/5.jpg",
+        "screenshots/ipad/6.jpg",
+        "screenshots/ipad/7.jpg",
+        "screenshots/ipad/8.jpg",
+        "screenshots/ipad/9.jpg",
+        "screenshots/ipad/10.jpg"
+      ]
     },
-    "supportUrl": "support.html",
-    "screenshotSets": [
-        {
-            "platform": "iphone",
-            "images": [
-                "screenshots/iphone/1.jpg",
-                "screenshots/iphone/2.jpg",
-                "screenshots/iphone/3.jpg",
-                "screenshots/iphone/4.jpg",
-                "screenshots/iphone/5.jpg",
-                "screenshots/iphone/6.jpg",
-                "screenshots/iphone/7.jpg",
-                "screenshots/iphone/8.jpg",
-                "screenshots/iphone/9.jpg",
-                "screenshots/iphone/10.jpg"
-            ]
-        },
-        {
-            "platform": "ipad",
-            "images": [
-                "screenshots/ipad/1.jpg",
-                "screenshots/ipad/2.jpg",
-                "screenshots/ipad/3.jpg",
-                "screenshots/ipad/4.jpg",
-                "screenshots/ipad/5.jpg",
-                "screenshots/ipad/6.jpg",
-                "screenshots/ipad/7.jpg",
-                "screenshots/ipad/8.jpg",
-                "screenshots/ipad/9.jpg",
-                "screenshots/ipad/10.jpg"
-            ]
-        },
-        {
-            "platform": "mac",
-            "images": [
-                "screenshots/mac/1.jpg",
-                "screenshots/mac/2.jpg",
-                "screenshots/mac/3.jpg",
-                "screenshots/mac/4.jpg",
-                "screenshots/mac/5.jpg",
-                "screenshots/mac/6.jpg",
-                "screenshots/mac/7.jpg",
-                "screenshots/mac/8.jpg"
-            ]
-        },
-        {
-            "platform": "vision",
-            "images": [
-                "screenshots/vision/1.jpg",
-                "screenshots/vision/2.jpg",
-                "screenshots/vision/3.jpg",
-                "screenshots/vision/4.jpg",
-                "screenshots/vision/5.jpg",
-                "screenshots/vision/6.jpg",
-                "screenshots/vision/7.jpg",
-                "screenshots/vision/8.jpg",
-                "screenshots/vision/9.jpg",
-                "screenshots/vision/10.jpg"
-            ]
-        }
-    ],
-    "stats": [
-        {
-            "value": "4",
-            "label": "Platforms — iPhone, iPad, Mac and Apple Vision Pro"
-        },
-        {
-            "value": "87",
-            "label": "Feature guides with steps, options and best practices"
-        },
-        {
-            "value": "45",
-            "label": "MCP tools so AI agents can build boards on Mac"
-        },
-        {
-            "value": "29",
-            "label": "Languages, with on-device AI and offline boards"
-        }
-    ],
-    "highlights": [
-        {
-            "eyebrow": "Reference boards",
-            "title": "Collect references, then make art",
-            "description": "Pull images, GIFs, WebP animations, video, PDFs and SVGs onto an infinite Metal canvas. Boards hold pages and layers, so a project stays in one place instead of a folder of loose files.",
-            "bullets": [
-                "Import from Photos, Files, the camera, the scanner or the clipboard",
-                "Share from any app straight to a board page, or to Capture Inbox",
-                "Drag and drop on iPad and Mac; one original per image, reused across boards"
-            ],
-            "image": "screenshots/mac/2.jpg",
-            "device": "mac",
-            "docs": "import"
-        },
-        {
-            "eyebrow": "Design",
-            "title": "Design UI and layouts on the same canvas",
-            "description": "Frames, Super Layout, components with variants, variables with modes and prototypes sit next to your references. Build an app screen, a poster or an App Store screenshot set without switching tools.",
-            "bullets": [
-                "Super Layout: rows, columns and grid flow with Hug, Fill and min/max",
-                "Components, variants and library boards for design systems",
-                "Prototype links and clickable HTML export"
-            ],
-            "image": "screenshots/mac/1.jpg",
-            "device": "mac",
-            "docs": "super-layout"
-        },
-        {
-            "eyebrow": "Make 3D",
-            "title": "Turn any flat layer into a 3D object",
-            "description": "Make 3D extrudes or inflates a layer or group from its real outline, holes included. Pick a surface, light it, pose it and place the render on the board at the exact size you need.",
-            "bullets": [
-                "Extrude or Inflate with depth, bevel and smoothing",
-                "Materials from glossy to glass and marble, with light and shadow presets",
-                "Edit 3D reopens the render with its saved settings"
-            ],
-            "image": "screenshots/mac/4.jpg",
-            "device": "mac",
-            "docs": "make-3d"
-        },
-        {
-            "eyebrow": "Model Studio",
-            "title": "Import and render 3D models",
-            "description": "Bring in USDZ, USD, OBJ, STL and more, pose and light the model, put your screenshots on device screens, and add a full-size render to the board.",
-            "bullets": [
-                "Camera angles such as Angled Left and Isometric, lighting presets such as Studio and Golden Hour",
-                "Screen plates place images on a model’s screens without touching the bezel",
-                "Transparent or colored backgrounds and exact output sizes"
-            ],
-            "image": "screenshots/mac/7.jpg",
-            "device": "mac",
-            "docs": "model-studio"
-        },
-        {
-            "eyebrow": "Study",
-            "title": "Study color, value and motion",
-            "description": "Generate palettes from the dominant colors in a reference, check values with grayscale and posterize, and step through GIFs and video frame by frame.",
-            "bullets": [
-                "Six- or twelve-color palettes, or sample an exact area",
-                "Grayscale with 2, 3, 4 or 6 posterize levels, plus composition grids",
-                "Save video frames straight to the board"
-            ],
-            "image": "screenshots/mac/8.jpg",
-            "device": "mac",
-            "docs": "palettes"
-        },
-        {
-            "eyebrow": "On-device AI",
-            "title": "Rename layers with AI",
-            "description": "Mica names layers from what they contain, on your device, with no account or network. Use it on one layer, a whole nested tree, or with your own naming style.",
-            "bullets": [
-                "AI Nested Rename walks frames and groups",
-                "Choose a naming style that matches your team",
-                "Runs locally; nothing leaves your device"
-            ],
-            "image": "screenshots/ipad/4.jpg",
-            "device": "ipad",
-            "docs": "ai-rename"
-        },
-        {
-            "eyebrow": "Apple Pencil",
-            "title": "Draw, mark up and measure",
-            "description": "Sketch over references, circle what matters, and measure proportions with Apple Pencil, a finger or a mouse. Annotations stay on the board, separate from the originals.",
-            "bullets": [
-                "Annotate, highlight and erase over any reference",
-                "Brush tool with paint texture and brush styles",
-                "Finger panning while you draw with Pencil"
-            ],
-            "image": "screenshots/iphone/9.jpg",
-            "device": "iphone",
-            "docs": "annotate"
-        },
-        {
-            "eyebrow": "Agents",
-            "title": "Let AI agents build boards for you",
-            "description": "On Mac, Mica runs a local MCP server. Connect Claude, Cursor, Codex or any MCP client and agents can read, create, edit and export boards with the same features you use, each call one undo step.",
-            "bullets": [
-                "45 tools covering items, effects, styles, variables, components and exports",
-                "Per-permission control, board scope and an Activity log",
-                "Local only: listens on 127.0.0.1 and never sees private boards"
-            ],
-            "image": "screenshots/mac/3.jpg",
-            "device": "mac",
-            "docs": "mcp-overview"
-        },
-        {
-            "eyebrow": "Apple Vision Pro",
-            "title": "Put your boards in the room",
-            "description": "Edit boards in a spatial workspace, pin reference boards to your walls, and open 3D references in a volume beside your work.",
-            "bullets": [
-                "Boards in their own windows, two-hand transforms on the selection",
-                "Frame a room board to match the wall",
-                "Inspect references up close without borders"
-            ],
-            "image": "screenshots/vision/3.jpg",
-            "device": "vision",
-            "docs": "vision-pro"
-        }
-    ]
+    {
+      "platform": "mac",
+      "images": [
+        "screenshots/mac/1.jpg",
+        "screenshots/mac/2.jpg",
+        "screenshots/mac/3.jpg",
+        "screenshots/mac/4.jpg",
+        "screenshots/mac/5.jpg",
+        "screenshots/mac/6.jpg",
+        "screenshots/mac/7.jpg",
+        "screenshots/mac/8.jpg"
+      ]
+    },
+    {
+      "platform": "vision",
+      "images": [
+        "screenshots/vision/1.jpg",
+        "screenshots/vision/2.jpg",
+        "screenshots/vision/3.jpg",
+        "screenshots/vision/4.jpg",
+        "screenshots/vision/5.jpg",
+        "screenshots/vision/6.jpg",
+        "screenshots/vision/7.jpg",
+        "screenshots/vision/8.jpg",
+        "screenshots/vision/9.jpg",
+        "screenshots/vision/10.jpg"
+      ]
+    }
+  ],
+  "stats": [
+    {
+      "value": "4",
+      "label": "Platforms — iPhone, iPad, Mac and Apple Vision Pro"
+    },
+    {
+      "value": "87",
+      "label": "Feature guides with steps, options and best practices"
+    },
+    {
+      "value": "45",
+      "label": "MCP tools so AI agents can build boards on Mac"
+    },
+    {
+      "value": "29",
+      "label": "Languages, with on-device AI and offline boards"
+    }
+  ],
+  "highlights": [
+    {
+      "eyebrow": "Reference boards",
+      "title": "Collect references, then make art",
+      "description": "Pull images, GIFs, WebP animations, video, PDFs and SVGs onto an infinite Metal canvas. Boards hold pages and layers, so a project stays in one place instead of a folder of loose files.",
+      "bullets": [
+        "Import from Photos, Files, the camera, the scanner or the clipboard",
+        "Share from any app straight to a board page, or to Capture Inbox",
+        "Drag and drop on iPad and Mac; one original per image, reused across boards"
+      ],
+      "image": "screenshots/mac/2.jpg",
+      "device": "mac",
+      "docs": "import"
+    },
+    {
+      "eyebrow": "Design",
+      "title": "Design UI and layouts on the same canvas",
+      "description": "Frames, Super Layout, components with variants, variables with modes and prototypes sit next to your references. Build an app screen, a poster or an App Store screenshot set without switching tools.",
+      "bullets": [
+        "Super Layout: rows, columns and grid flow with Hug, Fill and min/max",
+        "Components, variants and library boards for design systems",
+        "Prototype links and clickable HTML export"
+      ],
+      "image": "screenshots/mac/1.jpg",
+      "device": "mac",
+      "docs": "super-layout"
+    },
+    {
+      "eyebrow": "Make 3D",
+      "title": "Turn any flat layer into a 3D object",
+      "description": "Make 3D extrudes or inflates a layer or group from its real outline, holes included. Pick a surface, light it, pose it and place the render on the board at the exact size you need.",
+      "bullets": [
+        "Extrude or Inflate with depth, bevel and smoothing",
+        "Materials from glossy to glass and marble, with light and shadow presets",
+        "Edit 3D reopens the render with its saved settings"
+      ],
+      "image": "screenshots/mac/4.jpg",
+      "device": "mac",
+      "docs": "make-3d"
+    },
+    {
+      "eyebrow": "Model Studio",
+      "title": "Import and render 3D models",
+      "description": "Bring in USDZ, USD, OBJ, STL and more, pose and light the model, put your screenshots on device screens, and add a full-size render to the board.",
+      "bullets": [
+        "Camera angles such as Angled Left and Isometric, lighting presets such as Studio and Golden Hour",
+        "Screen plates place images on a model’s screens without touching the bezel",
+        "Transparent or colored backgrounds and exact output sizes"
+      ],
+      "image": "screenshots/mac/7.jpg",
+      "device": "mac",
+      "docs": "model-studio"
+    },
+    {
+      "eyebrow": "Study",
+      "title": "Study color, value and motion",
+      "description": "Generate palettes from the dominant colors in a reference, check values with grayscale and posterize, and step through GIFs and video frame by frame.",
+      "bullets": [
+        "Six- or twelve-color palettes, or sample an exact area",
+        "Grayscale with 2, 3, 4 or 6 posterize levels, plus composition grids",
+        "Save video frames straight to the board"
+      ],
+      "image": "screenshots/mac/8.jpg",
+      "device": "mac",
+      "docs": "palettes"
+    },
+    {
+      "eyebrow": "On-device AI",
+      "title": "Rename layers with AI",
+      "description": "Mica names layers from what they contain, on your device, with no account or network. Use it on one layer, a whole nested tree, or with your own naming style.",
+      "bullets": [
+        "AI Nested Rename walks frames and groups",
+        "Choose a naming style that matches your team",
+        "Runs locally; nothing leaves your device"
+      ],
+      "image": "screenshots/ipad/4.jpg",
+      "device": "ipad",
+      "docs": "ai-rename"
+    },
+    {
+      "eyebrow": "Apple Pencil",
+      "title": "Draw, mark up and measure",
+      "description": "Sketch over references, circle what matters, and measure proportions with Apple Pencil, a finger or a mouse. Annotations stay on the board, separate from the originals.",
+      "bullets": [
+        "Annotate, highlight and erase over any reference",
+        "Brush tool with paint texture and brush styles",
+        "Finger panning while you draw with Pencil"
+      ],
+      "image": "screenshots/iphone/9.jpg",
+      "device": "iphone",
+      "docs": "annotate"
+    },
+    {
+      "eyebrow": "Agents",
+      "title": "Let AI agents build boards for you",
+      "description": "On Mac, Mica runs a local MCP server. Connect Claude, Cursor, Codex or any MCP client and agents can read, create, edit and export boards with the same features you use, each call one undo step.",
+      "bullets": [
+        "45 tools covering items, effects, styles, variables, components and exports",
+        "Per-permission control, board scope and an Activity log",
+        "Local only: listens on 127.0.0.1 and never sees private boards"
+      ],
+      "image": "screenshots/mac/3.jpg",
+      "device": "mac",
+      "docs": "mcp-overview"
+    },
+    {
+      "eyebrow": "Apple Vision Pro",
+      "title": "Put your boards in the room",
+      "description": "Edit boards in a spatial workspace, pin reference boards to your walls, and open 3D references in a volume beside your work.",
+      "bullets": [
+        "Boards in their own windows, two-hand transforms on the selection",
+        "Frame a room board to match the wall",
+        "Inspect references up close without borders"
+      ],
+      "image": "screenshots/vision/3.jpg",
+      "device": "vision",
+      "docs": "vision-pro"
+    }
+  ],
+  "seoTitle": "Art reference boards and UI mockups for iPad and Mac | Mica",
+  "metaDescription": "Collect references on an infinite canvas, extract color palettes and build clickable UI prototypes. Explore Mica tutorials for artists and designers.",
+  "headline": "Keep references beside the design you’re making",
+  "category": "Art reference and UI design",
+  "access": "Start with one board, one page and up to 12 items free. Advanced features, including palette generation, require Mica Pro.",
+  "collection": "Creative tools",
+  "captions": {
+    "screenshots/iphone/1.jpg": "Designing an interface",
+    "screenshots/iphone/2.jpg": "Collecting art references",
+    "screenshots/iphone/3.jpg": "A canvas full of sketches",
+    "screenshots/iphone/4.jpg": "Sharing an image to a board",
+    "screenshots/iphone/5.jpg": "Renaming layers",
+    "screenshots/iphone/6.jpg": "A palette sampled from a photo",
+    "screenshots/iphone/7.jpg": "A layer in 3D",
+    "screenshots/iphone/8.jpg": "Selecting a video frame",
+    "screenshots/iphone/9.jpg": "Pencil annotation",
+    "screenshots/iphone/10.jpg": "A 3D desk lamp",
+    "screenshots/ipad/1.jpg": "Designing a screen",
+    "screenshots/ipad/2.jpg": "Collecting drawings",
+    "screenshots/ipad/3.jpg": "An infinite reference board",
+    "screenshots/ipad/4.jpg": "Renaming a layer",
+    "screenshots/ipad/5.jpg": "3D layers",
+    "screenshots/ipad/6.jpg": "Drawing on a reference",
+    "screenshots/ipad/7.jpg": "Placing a 3D model",
+    "screenshots/ipad/8.jpg": "A sampled palette",
+    "screenshots/ipad/9.jpg": "Choosing a video frame",
+    "screenshots/ipad/10.jpg": "Sharing to a canvas",
+    "screenshots/mac/1.jpg": "UI layouts on Mac",
+    "screenshots/mac/2.jpg": "An art reference collection",
+    "screenshots/mac/3.jpg": "Agent tools for boards",
+    "screenshots/mac/4.jpg": "3D layer controls",
+    "screenshots/mac/5.jpg": "Automatic layer names",
+    "screenshots/mac/6.jpg": "Motion study frames",
+    "screenshots/mac/7.jpg": "Working with a 3D model",
+    "screenshots/mac/8.jpg": "Color palettes from reference images",
+    "screenshots/vision/1.jpg": "A spatial UI mockup",
+    "screenshots/vision/2.jpg": "A reference board in space",
+    "screenshots/vision/3.jpg": "Boards in a room",
+    "screenshots/vision/4.jpg": "Borderless board view",
+    "screenshots/vision/5.jpg": "Pages of reference material",
+    "screenshots/vision/6.jpg": "Inspecting a reference photo",
+    "screenshots/vision/7.jpg": "Color palette study",
+    "screenshots/vision/8.jpg": "Capturing a video frame",
+    "screenshots/vision/9.jpg": "Layer name suggestions",
+    "screenshots/vision/10.jpg": "3D model in a board"
+  }
 }

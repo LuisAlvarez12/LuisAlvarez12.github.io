@@ -64,7 +64,7 @@
         document.title = titleText + ' — ' + app.name;
 
         // Back link
-        document.getElementById('back-link').href = basePath + 'app.html?id=' + encodeURIComponent(slug);
+        document.getElementById('back-link').href = '/apps/' + encodeURIComponent(slug) + '/';
 
         // Title
         document.getElementById('legal-title').textContent = app.name + ' ' + titleText;

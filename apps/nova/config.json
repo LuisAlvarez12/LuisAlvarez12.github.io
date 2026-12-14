@@ -1,14 +1,14 @@
 {
   "name": "Nova",
-  "subtitle": "VR and 3D video player for Apple Vision Pro",
-  "description": "Watch your own flat, 3D, 180°, 360°, fisheye and spatial videos. Adjust the screen and each eye, and import supported files from Files or Photos. Nova can generate and translate subtitles on your device after you download the models.",
+  "subtitle": "Watch compatible 3D, 180° and 360° videos on Apple Vision Pro. Stream from a Mac or NAS and generate subtitles on device.",
+  "description": "Watch compatible 3D, 180° and 360° videos on Apple Vision Pro. Stream from a Mac or NAS and generate subtitles on device.",
   "icon": "icon.png",
-  "coverImage": "screenshots/AVP-01-watch-any-3d-or-vr-video.jpg",
+  "coverImage": "screenshots/AVP-02-ai-subtitles-on-device.jpg",
   "appStoreUrl": "https://apps.apple.com/app/id6833111105",
   "accentColor": "#2563eb",
   "supportUrl": "support.html?id=nova",
   "platforms": [
-    "visionOS"
+    "vision"
   ],
   "tags": [
     "Video",
@@ -16,16 +16,15 @@
     "Subtitles"
   ],
   "screenshots": [
-    "screenshots/AVP-01-watch-any-3d-or-vr-video.jpg",
     "screenshots/AVP-02-ai-subtitles-on-device.jpg",
+    "screenshots/AVP-10-keep-it-private.jpg",
     "screenshots/AVP-03-sharpen-video-with-ai.jpg",
     "screenshots/AVP-04-tune-each-eye.jpg",
     "screenshots/AVP-05-step-inside-360.jpg",
     "screenshots/AVP-06-auto-detect-format.jpg",
     "screenshots/AVP-07-smooth-fast-motion.jpg",
     "screenshots/AVP-08-sound-that-surrounds-you.jpg",
-    "screenshots/AVP-09-plays-mkv-webm-and-avi.jpg",
-    "screenshots/AVP-10-keep-it-private.jpg"
+    "screenshots/AVP-09-plays-mkv-webm-and-avi.jpg"
   ],
   "features": [
     {
@@ -44,9 +43,12 @@
       "description": "Generate and translate subtitles after downloading the required models. Subtitle processing runs on Apple Vision Pro."
     },
     {
-      "icon": "🔑",
-      "title": "Nova Pro",
-      "description": "Free access covers the first 3 minutes of playback and AI subtitle processing per video, with up to 5 library entries. Monthly and Lifetime unlock the full length and an unlimited library."
+      "title": "Stream from a shared folder",
+      "description": "Connect to a Mac, PC or NAS over SMB on your home network."
+    },
+    {
+      "title": "Private playback",
+      "description": "Mark a video Private to hide it in Nova until you unlock it with Optic ID or your passcode. Originals outside Nova stay where they are."
     }
   ],
   "privacyPolicy": {
@@ -58,6 +60,10 @@
       {
         "title": "Videos, photos and subtitles",
         "content": "Nova accesses videos and subtitle files you select and can reference them in place or copy them into its local library. Nova stores library details, playback settings, bookmarks, thumbnails and generated subtitles on your device. Nova processes your video and audio on your device when generating or translating subtitles. It does not send that content to Rezonating Apps, RevenueCat or the model download provider for subtitle processing. If you choose iCloud Drive or another file provider, or save or share a file through a system service, that service handles the file under its own terms."
+      },
+      {
+        "title": "Network playback",
+        "content": "If you connect a shared folder, Nova uses the local network to discover servers, list folders and stream files. Your server handles sign-in and file requests. Nova saves server details on your device and saved passwords in Keychain. Remove the server in Nova to disconnect it."
       },
       {
         "title": "Subtitle model downloads",
@@ -80,7 +86,7 @@
         "content": "For questions or privacy requests, email team@rezonating.app."
       }
     ],
-    "lastUpdated": "November 23, 2026"
+    "lastUpdated": "December 12, 2026"
   },
   "termsAndConditions": {
     "sections": [
@@ -106,5 +112,23 @@
       }
     ],
     "lastUpdated": "November 23, 2026"
+  },
+  "seoTitle": "Private VR and 3D video player for Apple Vision Pro | Nova",
+  "metaDescription": "Play compatible 3D and VR videos from Files or a shared folder on Apple Vision Pro. Learn about private playback and on-device subtitles in Nova.",
+  "headline": "Play VR video from your Mac or NAS on Apple Vision Pro",
+  "category": "Private VR video player",
+  "access": "Try three minutes of playback and subtitle processing per video, with up to five library entries. Nova Pro unlocks full videos and an unlimited library.",
+  "collection": "Music & video",
+  "captions": {
+    "screenshots/AVP-01-watch-any-3d-or-vr-video.jpg": "Immersive video player controls",
+    "screenshots/AVP-02-ai-subtitles-on-device.jpg": "Generated subtitles on a video",
+    "screenshots/AVP-03-sharpen-video-with-ai.jpg": "Sharpening comparison",
+    "screenshots/AVP-04-tune-each-eye.jpg": "Separate adjustments for each eye",
+    "screenshots/AVP-05-step-inside-360.jpg": "Viewing 360-degree footage",
+    "screenshots/AVP-06-auto-detect-format.jpg": "Video projection format selection",
+    "screenshots/AVP-07-smooth-fast-motion.jpg": "Motion settings for action footage",
+    "screenshots/AVP-08-sound-that-surrounds-you.jpg": "Spatial sound settings",
+    "screenshots/AVP-09-plays-mkv-webm-and-avi.jpg": "File library with compatible formats",
+    "screenshots/AVP-10-keep-it-private.jpg": "Private library access"
   }
 }

@@ -1,0 +1,28 @@
+[
+  {
+    "lang":"ja","app":"lathe","slug":"play-local-music","image":1,
+    "title":"手持ちの音楽ファイルをレコードのように再生する",
+    "summary":"iPhoneやiPadの「ファイル」に保存したアルバムを、Latheのターンテーブルで再生してみましょう。手持ちの音源を聴くのにApple Musicのサブスクリプションは必要ありません。",
+    "steps":[
+      ["アルバムを用意する","対応する音楽ファイルを一つのフォルダにまとめます。クラウドにある曲をオフラインで聴く場合は、あらかじめ端末にダウンロードしてください。"],
+      ["フォルダを選ぶ","Latheの設定で音楽フォルダを選び、保存先へのアクセスを許可します。ライブラリの音楽フォルダに曲が表示されることを確認します。"],
+      ["レコードに針を落とす","アルバムを開いて針を落とし、レコードのノイズを好みに合わせて調整します。再生中に画面をロックすると、ロック画面からも操作できます。"],
+      ["ほかの音源を試す","端末のミュージックライブラリに切り替えたり、Apple Musicのサブスクリプションで配信曲を聴いたりできます。"]
+    ],
+    "help":"曲が表示されない場合は「ファイル」で曲を開き、ダウンロードが完了しているか確認してください。保存先を移動した場合はフォルダを選び直します。",
+    "access":"基本の再生は無料です。買い切りのLathe Proでは、追加の部屋やデッキ、デザインの保存機能が使えます。"
+  },
+  {
+    "lang":"es","app":"peely","slug":"create-profile-picture","image":0,
+    "title":"Crea una foto de perfil redonda con tu mascota",
+    "summary":"Recorta una foto de tu mascota y conviértela en un retrato circular para tus perfiles. Puedes guardar la imagen fija gratis.",
+    "steps":[
+      ["Elige una foto","Busca una foto con espacio alrededor de las orejas. Ábrela en Peely para separar a tu mascota del fondo."],
+      ["Ajusta los bordes","Acerca la imagen y borra los restos de fondo. Recupera el pelo o los bigotes que falten y guarda el sticker."],
+      ["Encuadra el retrato","Elige la opción para crear una foto de perfil. Selecciona un color que contraste con el pelo, ajusta el tamaño y activa la opción de guardar como círculo."],
+      ["Comprueba el resultado","Guarda la imagen y mírala en pequeño. Si la aplicación de destino ya recorta la foto en círculo, prueba con la versión cuadrada."]
+    ],
+    "help":"Si no puedes guardar la foto, comprueba que Peely tenga permiso para añadir imágenes a Fotos.",
+    "access":"Puedes crear hasta siete stickers gratis y compartirlos como imágenes fijas de uno en uno. Las animaciones y la exportación en GIF requieren Peely Pro."
+  }
+]
