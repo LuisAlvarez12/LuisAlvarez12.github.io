@@ -74,10 +74,10 @@ ${Object.entries(alternates).map(([l,p])=>`<link rel="alternate" hreflang="${l}"
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="/assets/favicon.png">
 <link rel="stylesheet" href="/css/style.css?v=7">
-<link rel="stylesheet" href="/css/discovery.css?v=3">
+<link rel="stylesheet" href="/css/discovery.css?v=${home?4:3}">
 ${meta}
 ${schema?`<script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org',...schema}).replaceAll('<','\\u003c')}</script>`:''}
-<script defer src="/js/site.js?v=3"></script>
+<script defer src="/js/site.js?v=${home?4:3}"></script>
 </head>
 <body class="${home?'home-page':a?.preview?'in-development':''}"${a?' data-product="'+a.slug+'"':''}>
 ${nav()}
@@ -107,18 +107,36 @@ const micaPicks=[
   {app:'mica',slug:'reference-beside-drawing',title:'Keep a reference beside your drawing'},
   {app:'mica',slug:'mcp-connect',title:'Connect an agent to Mica on Mac'}
 ]
+function stickerPanel() {
+  const packs = [
+    ['Schnauzer', 'Free', '100+ stickers for everyday replies. Wave hello, send a heart or surprise a friend.', [1,4,58]],
+    ['Schnauzer Animated', 'One-time purchase', '100+ animated stickers. Send a giggle, a playful tumble or a very necessary cup of coffee.', [53,54,111]]
+  ]
+  return `<section id="stickers">
+    <h2>Wufii sticker packs</h2>
+    <p>Coming soon to Messages on iPhone and iPad.</p>
+    <div class="wufii-packs">${packs.map(([name,price,copy,ids],i)=>`
+      <article class="tile">
+        <div class="wufii-name"><img src="/assets/wufii/mark.svg" alt="" width="56" height="29"><h3>Wufii: ${e(name)}</h3></div>
+        <div class="wufii-art">${ids.map(id=>`<img loading="lazy" width="160" height="160" alt="" src="/assets/wufii/${id}.webp" ${i?'data-animation="/assets/wufii/'+id+'.png"':''}>`).join('')}</div>
+        <div class="inset"><strong>${price}</strong><p>${copy}</p>${i?'<button class="wufii-play" hidden>Play animations</button>':''}</div>
+      </article>`).join('')}</div>
+    <div class="actions">${link('/support.html#wufii','Sticker support')}${link('/privacy/wufii/','Privacy policy')}${link('/terms/wufii/','Terms of use')}</div>
+  </section>`
+}
 function home() {
-  page('/','Apps and games for Apple devices | Rezonating Apps','Explore independent apps and games for Apple devices. Play records, read comics and make stickers, or preview Butterfry.',`
+  page('/','Apps, games and stickers for Apple devices | Rezonating Apps','Explore independent apps and games for Apple devices. Play records, read comics and make stickers, or preview Butterfry.',`
 <header class="hero"><div class="hero-stars" id="hero-stars" aria-hidden="true"></div>
 <div class="hero-inner"><div class="hero-content">
 <h1 class="hero-title">Building <span class="gradient-text">Rezonating</span> Experiences</h1>
-<p>Independent apps and games for iPhone, iPad, Mac and Apple Vision Pro.</p>
+<p>Independent apps, games and stickers for iPhone, iPad, Mac and Apple Vision Pro.</p>
 </div>
 ${fs.readFileSync('content/galaxy.html','utf8')}</div></header>
 <div class="wrap chunk" id="catalog">
 <nav class="catalog-tabs" aria-label="Browse by product type">
 <a href="#apps" id="apps-tab">Apps</a>
 <a href="#games" id="games-tab">Games</a>
+<a href="#stickers" id="stickers-tab">Stickers</a>
 </nav>
 <div id="apps-panel">
 <section id="apps">
@@ -131,7 +149,8 @@ ${fs.readFileSync('content/galaxy.html','utf8')}</div></header>
 <div id="games">
 ${shelf(groupByKind(live,'game'),'Available games')}
 ${shelf(gamePreviews,'Games in development')}
-</div></div>
+</div>
+${stickerPanel()}</div>
 <section class="wrap chunk"><h2>Need help with an app or game?</h2><p>${link('/support.html','Find support')} or email <a href="mailto:team@rezonating.app">team@rezonating.app</a>.</p></section>`,
   {home:true,schema:org,meta:'<script defer src="/js/galaxy.js?v=5"></script>'})
 }

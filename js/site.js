@@ -21,7 +21,7 @@
     if (catalog) {
         const list = catalog.querySelector('.catalog-tabs')
         const links = [...list.querySelectorAll('a')]
-        const panels = [document.getElementById('apps-panel'), document.getElementById('games')]
+        const panels = [document.getElementById('apps-panel'), document.getElementById('games'), document.getElementById('stickers')]
         list.setAttribute('role', 'tablist')
         function select(index, focus = false) {
             links.forEach((link, i) => {
@@ -58,7 +58,7 @@
             })
         })
         function restore() {
-            select(location.hash === '#games' ? 1 : 0)
+            select(Math.max(0, links.findIndex(tab => tab.hash === location.hash)))
             if (links.some(link => link.hash === location.hash)) {
                 requestAnimationFrame(() => list.scrollIntoView({block: 'start', behavior: 'instant'}))
             }
@@ -69,13 +69,25 @@
                 if (event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return
                 event.preventDefault()
                 menu.open = false
-                navigate(link.hash === '#games' ? 1 : 0)
+                navigate(links.findIndex(tab => tab.hash === link.hash))
                 list.scrollIntoView({block: 'start'})
             })
         }
         window.addEventListener('hashchange', restore)
         window.addEventListener('pageshow', event => { if (event.persisted) restore() })
         restore()
+        const play = catalog.querySelector('.wufii-play')
+        if (play) {
+            play.hidden = false
+            play.addEventListener('click', () => {
+                const start = play.textContent === 'Play animations'
+                for (const image of play.closest('article').querySelectorAll('[data-animation]')) {
+                    image.dataset.poster ||= image.src
+                    image.src = start ? image.dataset.animation : image.dataset.poster
+                }
+                play.textContent = start ? 'Pause animations' : 'Play animations'
+            })
+        }
     }
 
     const filters = document.querySelector('.filters')

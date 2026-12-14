@@ -1,0 +1,29 @@
+{
+  "name": "Wufii Stickers",
+  "url": "/#stickers",
+  "supportTopics": [
+    {"title":"Find your stickers","content":"Open a conversation in Messages on iPhone or iPad. Tap the plus button, choose Stickers, then select your Wufii pack. Tap a sticker to send it or touch and hold to drag it onto a message. The packs live inside Messages and have no separate Home Screen app."},
+    {"title":"Still and animated editions","content":"Wufii: Schnauzer contains still stickers. Wufii: Schnauzer Animated is a separate purchase. To download a pack again, check your App Store purchase history using the Apple Account you used to get it."},
+    {"title":"Contact us","content":"Include the breed, edition, device and system version. Please leave out private messages, account credentials and payment information."}
+  ],
+  "privacyPolicy": {
+    "lastUpdated":"December 14, 2026",
+    "sections":[
+      {"title":"Which packs this covers","content":"Rezonating Apps, LLC publishes Wufii sticker packs for Messages. This policy covers Wufii: Schnauzer, Wufii: Schnauzer Animated and other Wufii sticker packs that link here."},
+      {"title":"When you use a sticker","content":"The sticker artwork is bundled on your device. The packs do not collect, store or transmit personal information to us. We cannot read your messages or see your recipients, your contacts or which stickers you choose. There is no Wufii account, tracking, advertising or third-party analytics in the packs. We do not sell personal information."},
+      {"title":"Messages and purchases","content":"Apple handles message delivery, downloads and billing. Recipients can save or share what you send. We do not receive your payment details. Apple may provide aggregate store reports. See https://www.apple.com/legal/privacy/ for information about Apple’s practices."},
+      {"title":"Support and your choices","content":"If you email team@rezonating.app, we receive your email address and what you choose to share. We use this to answer your question and troubleshoot the issue. Our email provider processes this correspondence. We retain it only as needed for support or legal obligations. Please omit private conversations and payment details. You can request access, correction or deletion of your support information at the same address, subject to applicable law."},
+      {"title":"Children and changes","content":"The packs do not collect information from children. A parent or guardian can contact us about information a child may have sent to support. We will post changes here with a revised date."}
+    ]
+  },
+  "termsAndConditions": {
+    "lastUpdated":"December 14, 2026",
+    "sections":[
+      {"title":"Using Wufii","content":"These terms apply to Wufii: Schnauzer, Wufii: Schnauzer Animated and other Wufii sticker packs from Rezonating Apps, LLC that link here. You may send and place the stickers in your personal conversations, including messages to friends and family."},
+      {"title":"Your license","content":"The packs are licensed under Apple’s Standard Licensed Application End User License Agreement at https://www.apple.com/legal/internet-services/itunes/dev/stdeula/. These terms supplement that license. The Apple license governs if the terms conflict. Nothing here limits your mandatory consumer rights."},
+      {"title":"Artwork and respectful use","content":"Rezonating Apps, LLC and its licensors retain their rights to the artwork and Wufii branding. Ordinary messaging use is welcome. Unless authorized by us or permitted by law, you may not extract and redistribute the artwork as a sticker pack, sell it as merchandise or present it as your own. Use the packs lawfully and respect other people’s rights."},
+      {"title":"Downloads and payments","content":"Free and paid packs are separate downloads. The animated Schnauzer pack is a one-time purchase. Apple displays the local price before purchase and handles billing and refund requests. For purchase assistance visit https://reportaproblem.apple.com/. Availability and compatibility may vary by device and region."},
+      {"title":"Privacy and support","content":"Read the shared Wufii privacy policy at https://rezonating.app/privacy/wufii/. Questions about licensing, support or these terms can be sent to team@rezonating.app. We will post updates here with the revision date."}
+    ]
+  }
+}
