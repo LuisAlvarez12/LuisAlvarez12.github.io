@@ -6,6 +6,7 @@ const APPS = [
     "uncover",
     "mica",
     "peely",
+    "trashcam",
     "timedots",
     "lathe",
     "nova"
