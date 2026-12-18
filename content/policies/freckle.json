@@ -1,0 +1,137 @@
+{
+  "name": "Freckle",
+  "platforms": [
+    "iphone",
+    "ipad"
+  ],
+  "privacyPolicy": {
+    "lastUpdated": "December 18, 2026",
+    "sections": [
+      {
+        "title": "Privacy Policy",
+        "content": "Effective December 18, 2026 · Version 2\n\nThis policy explains what happens to information when you use the Freckle app. It is written by Rezonating Apps, LLC (\"we\", \"us\").\n\nYour photos, notes, spots, measurements and body areas stay in the journal on this device unless you choose to share or export them. We do not receive your journal, sell your data or track you across apps."
+      },
+      {
+        "title": "1. What stays with you",
+        "content": "Everything you create in Freckle is processed on your iPhone or iPad:\n\n- photos and depth data, and the crops and outlines made from them\n- spots, measurements, comparisons, charts and trends\n- names of the people you keep journals for, notes, tags, colours and body-figure markers\n- reminder schedules, article preferences, app lock and other settings\n\nFreckle does not sync the journal. The app marks its journal directory for exclusion from automatic device backups. Make a password-protected backup in Settings before deleting the app or changing devices. If you previously used a version with iCloud sync, any earlier copies in iCloud or on another device are separate. This version does not download or erase them.\n\nBecause these things never reach us, we don't collect, store or sell any health information, consumer health data, biometric data or photos of you or anyone else."
+      },
+      {
+        "title": "2. What we do receive",
+        "content": "Purchases. Apple processes payments and provides purchase records to verify access, restore purchases and manage renewals. Builds configured with RevenueCat also send an anonymous app user ID, purchase history and technical details such as device model, IP address, system version and storefront to RevenueCat for purchase management. Journal content is never included. A local Keychain marker records use of the free scan and can survive reinstallation.\n\nArticles. The reading list and illustrations are included with the app. Opening an article connects you to the publisher’s website. The publisher may receive your IP address, browser information and the page you visit under its own privacy policy.\n\nWe don't use advertising identifiers, analytics or crash-reporting services, advertising networks, or tracking across apps and websites."
+      },
+      {
+        "title": "3. Device permissions",
+        "content": "- Camera: to take photos and, on supported devices, depth measurements. Used only on your device.\n- Files: you choose where to save an export or which encrypted backup to restore.\n- Notifications: for re-check reminders you turn on. Reminders are scheduled on your device and never name a spot or body area.\n- Face ID or passcode: for the optional app lock. Apple handles the check; Freckle only learns whether it succeeded and never receives biometric data.\n\nYou can change these permissions at any time in the Settings app."
+      },
+      {
+        "title": "4. Backups, exports and sharing",
+        "content": "Encrypted backups and exported cards, summaries and PDFs are created on your device. They only go where you send them. Once you share or save them somewhere else, that place's privacy practices apply, and we can't recall or delete them. We can't recover a forgotten backup password."
+      },
+      {
+        "title": "5. Children",
+        "content": "Freckle isn't directed at children, and only adults may accept its Terms. A parent or guardian may keep a journal for their child. That content stays on the parent's device like everything else, and we never receive it."
+      },
+      {
+        "title": "6. Keeping and deleting information",
+        "content": "In Settings you can delete a body area, a profile or the entire local journal. Removing the app deletes the local journal. Delete any exports, earlier cloud copies or encrypted backups separately. Apple and any configured purchase provider keep transaction records as needed to manage purchases and meet legal obligations."
+      },
+      {
+        "title": "7. Your rights",
+        "content": "Depending on where you live (for example under the GDPR, UK GDPR, or California and other U.S. state privacy laws), you may have rights to access, correct, delete or move personal information, to object to or restrict processing, and to not be discriminated against for using these rights. Because we hold almost nothing about you, most of these rights you can use directly in the app. For anything else, including purchase records, contact us at team@rezonating.app. You can also complain to your local data-protection authority.\n\nWe don't sell or share personal information for cross-context behavioural advertising, as those terms are defined in California law."
+      },
+      {
+        "title": "8. Security",
+        "content": "Your library is protected by iOS file protection on your device, and backups are encrypted with AES-256 using a password only you know. No system is perfectly secure; keep your devices, Apple Account and backup passwords safe."
+      },
+      {
+        "title": "9. Where processing happens",
+        "content": "Apple, publishers and any configured purchase provider may process the information described above in the United States or other countries. If you email support, we use your message and address to respond and retain them as needed to resolve your request. Please do not send photos or personal journal details."
+      },
+      {
+        "title": "10. Changes",
+        "content": "If we change this policy in a material way, we'll show you the new version in the app and ask you to review it before you continue. The version and effective date are shown at the top."
+      },
+      {
+        "title": "11. Contact",
+        "content": "Rezonating Apps, LLC · team@rezonating.app"
+      }
+    ]
+  },
+  "termsAndConditions": {
+    "lastUpdated": "December 18, 2026",
+    "sections": [
+      {
+        "title": "Terms of Use",
+        "content": "Effective December 18, 2026 · Version 2\n\nThese Terms of Use (\"Terms\") are an agreement between you and Rezonating Apps, LLC (\"we\", \"us\") for the Freckle app (\"Freckle\" or \"the app\"). By tapping to agree, or by using the app, you accept these Terms and our Privacy Policy. If you don't agree, don't use Freckle.\n\nPlease read section 2 carefully. Freckle is not a medical device and does not give medical advice. Section 13 also contains an arbitration agreement and class-action waiver that affect how disputes are resolved."
+      },
+      {
+        "title": "1. What Freckle is",
+        "content": "Freckle is a personal photo journal for skin, in the same way a workout log is a journal for exercise. It helps you take photos of areas of your skin, keep the photos in order, mark spots you want to follow, and look at your own photos side by side over time.\n\nFreckle is intended for general wellness, personal record keeping and cosmetic interest only."
+      },
+      {
+        "title": "2. Freckle is not a medical device or medical advice",
+        "content": "- Freckle is not a medical device. It has not been reviewed, cleared or approved by the U.S. Food and Drug Administration or by any other health authority.\n- Freckle is not intended to diagnose, screen for, detect, treat, cure, mitigate or prevent any disease or condition, including skin cancer or melanoma.\n- Freckle never tells you whether a spot is harmless, benign, suspicious, dangerous or healthy, and nothing in the app should be read that way. The absence of a message, a marker or a change is not a sign that a spot is fine.\n- Spot suggestions are made by automated image processing. They can miss spots, mark things that aren't spots, and differ from one photo to the next.\n- Sizes, areas, shapes, colours, contrast and changes are measured from photos. They are approximate and are affected by lighting, angle, distance, focus, camera, skin products and other factors. They describe the photo, not the health of your skin.\n- Articles in the Feed are general information. They are not advice for you or anyone else.\n- Using Freckle does not create a doctor–patient or any other professional relationship.\n- Do not use Freckle to decide whether to see a doctor, or to delay, skip or replace a skin check or medical care. If a spot is new, changing, bleeding, itching or worries you for any reason, see a dermatologist or another qualified clinician. In an emergency, call your local emergency number.\n\nYou agree that you are solely responsible for any decision you make about your health or anyone else's, and that you won't rely on Freckle for those decisions."
+      },
+      {
+        "title": "3. Who can use Freckle",
+        "content": "You must be at least 18 years old, or the age of majority where you live, to accept these Terms. Freckle lets you keep journals for other people. You may only photograph and keep a journal for another person if you are that person's parent or legal guardian, or if that person has given you permission. You are responsible for having that permission and for respecting their privacy."
+      },
+      {
+        "title": "4. Your photos and notes",
+        "content": "- Your photos, notes, spots, measurements and other content (\"Your Content\") belong to you. We don't claim any ownership of it.\n- Your Content is processed and stored on this device unless you export or share it. We don't receive it and can't see it. See the Privacy Policy for details.\n- Because we never hold Your Content, we can't recover it. You are responsible for your devices, your manual backups and your backup passwords. We aren't responsible for lost, deleted or corrupted content.\n- When you export, share or back up content, you choose where it goes. Once it leaves the app, it is outside our control and you are responsible for it.\n- Don't use Freckle to photograph anyone without their permission, to store content that is unlawful, or to store intimate images of anyone who hasn't agreed to it."
+      },
+      {
+        "title": "5. Purchases",
+        "content": "- Freckle offers a free tier and paid plans (for example, a monthly subscription and a one-time Lifetime purchase). Prices are shown in the app before you buy.\n- Purchases are made through Apple's App Store and are subject to Apple's terms. Payment is charged to your Apple Account.\n- Subscriptions renew automatically until you cancel. You can cancel at least 24 hours before the end of the current period in your Apple Account settings. Deleting the app doesn't cancel a subscription.\n- Refunds are handled by Apple under Apple's policies.\n- We may change features, plans or prices in the future. Changes to a subscription price follow Apple's rules for notice and consent."
+      },
+      {
+        "title": "6. Your licence to use Freckle",
+        "content": "We grant you a personal, non-exclusive, non-transferable, revocable licence to use Freckle on Apple devices that you own or control, as allowed by these Terms and the App Store's usage rules. You may not copy, modify, distribute, sell or rent the app; reverse engineer it except where the law allows; get around purchase or access controls; or use it to break any law or anyone's rights."
+      },
+      {
+        "title": "7. Third-party services and content",
+        "content": "Freckle relies on services from others, such as Apple (App Store and Face ID) and, where configured, RevenueCat (purchase records). Their own terms and privacy policies apply to them. Articles may link to other websites. We don't control and aren't responsible for third-party services, websites or content."
+      },
+      {
+        "title": "8. Disclaimer of warranties",
+        "content": "TO THE FULLEST EXTENT PERMITTED BY LAW, FRECKLE AND EVERYTHING IN IT, INCLUDING SPOT SUGGESTIONS, MEASUREMENTS, COMPARISONS, CHARTS, REMINDERS, EXPORTS AND ARTICLES, ARE PROVIDED \"AS IS\" AND \"AS AVAILABLE\", WITHOUT WARRANTIES OF ANY KIND, WHETHER EXPRESS, IMPLIED OR STATUTORY, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, ACCURACY, TITLE AND NON-INFRINGEMENT. WE DON'T WARRANT THAT FRECKLE WILL FIND ANY PARTICULAR SPOT OR CHANGE, THAT ANY MEASUREMENT IS ACCURATE, THAT THE APP WILL BE UNINTERRUPTED OR ERROR-FREE, OR THAT YOUR CONTENT WILL NOT BE LOST. YOU USE FRECKLE AT YOUR OWN RISK."
+      },
+      {
+        "title": "9. Limitation of liability",
+        "content": "TO THE FULLEST EXTENT PERMITTED BY LAW, Rezonating Apps, LLC AND ITS OWNERS, EMPLOYEES, CONTRACTORS AND SUPPLIERS WILL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY OR PUNITIVE DAMAGES, OR FOR ANY LOSS OF DATA, PROFITS OR GOODWILL, OR FOR ANY PERSONAL INJURY, ILLNESS, DELAYED OR MISSED DIAGNOSIS OR TREATMENT, ARISING FROM OR RELATED TO YOUR USE OF OR RELIANCE ON FRECKLE, EVEN IF WE WERE TOLD THEY WERE POSSIBLE. OUR TOTAL LIABILITY FOR ALL CLAIMS RELATED TO FRECKLE WILL NOT EXCEED THE GREATER OF THE AMOUNT YOU PAID US FOR FRECKLE IN THE 12 MONTHS BEFORE THE CLAIM AROSE, OR US $50.\n\nSome places don't allow certain warranties to be excluded or liability to be limited. In those places, these sections apply only as far as the law allows, and nothing in these Terms limits liability that cannot be limited by law, such as for death or personal injury caused by our negligence where that rule applies, or for fraud."
+      },
+      {
+        "title": "10. Indemnity",
+        "content": "To the extent permitted by law, you agree to defend, indemnify and hold harmless Rezonating Apps, LLC from claims, losses and costs (including reasonable legal fees) arising from your misuse of Freckle, Your Content, your breach of these Terms, or your violation of anyone's rights, including photographing or keeping a journal for someone without permission."
+      },
+      {
+        "title": "11. Ending your use",
+        "content": "You can stop using Freckle at any time by deleting your content in Settings and deleting the app. We may suspend or end your licence if you break these Terms. Sections 2, 4, and 8 to 15 continue to apply after your use ends."
+      },
+      {
+        "title": "12. Changes to Freckle and these Terms",
+        "content": "We may update the app and these Terms. If we make a material change to these Terms, we'll ask you to review and accept the new version in the app before you continue. The version and effective date are shown at the top."
+      },
+      {
+        "title": "13. Disputes, arbitration and class-action waiver",
+        "content": "If you live in the United States: you and we agree to resolve any dispute related to Freckle or these Terms through final and binding individual arbitration, administered by the American Arbitration Association under its Consumer Arbitration Rules, instead of in court, except that either of us may bring an individual claim in small-claims court. You and we each waive the right to a jury trial and to take part in a class action, class arbitration or representative action. Before starting arbitration, you agree to contact us at team@rezonating.app and try to resolve the dispute informally for 60 days. You may opt out of this arbitration agreement by emailing us within 30 days of first accepting these Terms. If the class-action waiver is found unenforceable for a claim, that claim will be decided in court and not in arbitration.\n\nIf you live outside the United States: this section doesn't apply, and you keep any right you have under local law to bring a claim in the courts where you live."
+      },
+      {
+        "title": "14. Governing law",
+        "content": "The Apple Standard EULA (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) applies to the App Store licence. Applicable law governs these additional terms. Consumer protections that you have under the law of your home country remain in effect."
+      },
+      {
+        "title": "15. Apple",
+        "content": "These Terms are between you and Rezonating Apps, LLC, not Apple. Apple isn't responsible for Freckle or its content, has no obligation to provide maintenance or support for it, and isn't responsible for any claims about it, including product-liability claims, claims that it doesn't meet a legal or regulatory requirement, consumer-protection or privacy claims, or intellectual-property claims. If Freckle fails to conform to an applicable warranty, you may notify Apple and Apple will refund the purchase price, if any, and to the maximum extent permitted by law Apple has no other warranty obligation. You confirm that you aren't located in a country subject to a U.S. government embargo and aren't on any U.S. government list of prohibited or restricted parties. Apple and its subsidiaries are third-party beneficiaries of these Terms and may enforce them against you."
+      },
+      {
+        "title": "16. General",
+        "content": "These Terms, the applicable App Store licence and the Privacy Policy are the entire agreement between you and us about Freckle. If part of these Terms can't be enforced, the rest stays in effect. Our not enforcing a part of these Terms isn't a waiver. You may not transfer these Terms; we may transfer them as part of a merger, acquisition or sale of assets."
+      },
+      {
+        "title": "17. Contact",
+        "content": "Questions about these Terms: team@rezonating.app"
+      }
+    ]
+  }
+}
