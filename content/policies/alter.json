@@ -1,0 +1,29 @@
+{
+  "name": "Alter",
+  "privacyPolicy": {
+    "lastUpdated": "December 18, 2026",
+    "sections": [
+      {"title":"How Alter works","content":"Rezonating Apps, LLC provides Alter. You can use Alter without creating an account. Alter converts files on your device. We do not receive your files for conversion, sell your personal information, show third-party ads or track you across other companies’ apps or websites."},
+      {"title":"Files and permissions","content":"You choose the files, photos, videos and folders Alter can access. Where supported, the document scanner uses the camera when you choose to scan. Alter asks before it adds media to Photos. You can change permissions in system settings. Text recognition and speech transcription run on your device. Downloading a speech model may require an internet connection. External model providers and links you open have their own privacy practices."},
+      {"title":"Storage and deletion","content":"Alter keeps working copies of imported files, previews, queue records, conversion settings and results on your device. A saved folder permission lets the app return to a folder you chose. Clearing the queue does not erase completed exports. Delete results in Exports or use Clear all data in Settings to remove Alter’s local data. Files saved outside Alter, shared copies, device backups and files synced by your storage provider are managed separately."},
+      {"title":"Where information goes","content":"Opening a cloud file, saving to a synced folder or sharing a result may transfer content through a provider you choose. Apple processes payments. RevenueCat uses an anonymous app user ID, transaction and subscription history, entitlement status, paywall interactions and technical information such as app and device versions to show purchase options, measure their performance, verify purchases and restore access. Alter does not send your conversion files or transcripts to RevenueCat. See https://www.revenuecat.com/privacy/ and https://www.apple.com/legal/privacy/."},
+      {"title":"Support and privacy requests","content":"If you email team@rezonating.app, we receive your address and what you send. We use this information to respond and resolve the issue. Avoid sending private files or passwords. Contact us there to ask about access, correction or deletion. We retain support information as needed to handle the request and meet legal obligations. Removing Alter does not cancel a subscription or erase purchase records held by Apple or RevenueCat."}
+    ]
+  },
+  "termsAndConditions": {
+    "lastUpdated":"December 18, 2026",
+    "sections":[
+      {"title":"Using Alter","content":"Rezonating Apps, LLC provides Alter under Apple’s standard end user license agreement at https://www.apple.com/legal/internet-services/itunes/dev/stdeula/. Use files you have permission to process. You remain responsible for where you save or share results."},
+      {"title":"Check your results","content":"Format support depends on the file, device and available codecs. Conversions can change quality, layout and metadata. Check recognized text, captions and exports before relying on them. Keep separate backups, especially before enabling original deletion or replacement. Keep Alter active until the queue finishes."},
+      {"title":"Free previews and Alter Pro","content":"Free previews cover five seconds of media, an image or first-page thumbnail, or up to 500 characters of text. Pro unlocks full results, playback, the export library, saving and sharing. Choose a monthly auto-renewing subscription or a one-time lifetime purchase. Apple displays your local price before payment and charges your Apple Account when you confirm."},
+      {"title":"Manage a subscription","content":"Monthly subscriptions renew automatically unless you cancel at least 24 hours before the current period ends. Apple may charge for renewal within the last 24 hours of the period. Manage or cancel in your Apple Account subscriptions. Buying lifetime access does not cancel an existing subscription. Restore eligible purchases in Alter’s Settings with the same Apple Account."},
+      {"title":"Help","content":"Contact team@rezonating.app for support. For purchase issues and refund requests, visit https://reportaproblem.apple.com/."}
+    ]
+  },
+  "supportTopics":[
+    {"title":"Convert your first file","content":"Choose Add files or Photos in Home, pick an output for each file type and start the queue. If a file is pending, open Queue and choose an output. Keep Alter active until conversion finishes. Find completed results in Exports."},
+    {"title":"Why can I only preview part of a file?","content":"Free previews show five seconds of media, a thumbnail or up to 500 characters of text. Full results, playback, saving and sharing require Alter Pro. If you already purchased Pro, open Settings and choose Restore purchases with the Apple Account you used."},
+    {"title":"Troubleshoot a failed conversion","content":"In Queue, open See why on the failed item. Check that the source is downloaded and readable, make sure you have storage space, then try a compatible output. For transcription, check the selected language and local model. When contacting support, include the source and output formats and the error message. Leave out private files."},
+    {"title":"Manage purchases and stored results","content":"Manage monthly renewal in your Apple Account subscriptions. Delete completed results in Exports. Clearing the queue leaves those results in place. Removing the app does not cancel billing."}
+  ]
+}
